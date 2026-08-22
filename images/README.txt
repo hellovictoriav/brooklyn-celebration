@@ -1,1 +1,2 @@
-Optional local venue photos. Add folders named by listing id (e.g. images/celestine/01.jpg) and list paths in listings.json "photos". Until then cards use warm gradient placeholders (rooftops get a distinct gradient).
+Local venue photos downloaded from official venue marketing pages (and cloversbk.com for Clover's Gallery).
+Folders are named by listing id; paths are listed in listings.json "photos" for the carousel.

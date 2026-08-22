@@ -1,9 +1,14 @@
 {
   "updated": "2026-08-22",
-  "brief": "Fall 2026 · soft 60–90 guests (cost may flex count) · prefer package/buyout · ceremony↔party spectrum informed by space",
-  "anchors": ["Mango Bay", "Bar Kabawa (taste)", "1 Hotel", "Resident chef concept"],
+  "brief": "Fall 2026 \u00b7 soft 60\u201390 guests (cost may flex count) \u00b7 prefer package/buyout \u00b7 ceremony\u2194party spectrum informed by space",
+  "anchors": [
+    "Mango Bay",
+    "Bar Kabawa (taste)",
+    "1 Hotel",
+    "Resident chef concept"
+  ],
   "scorecard_url": "https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit",
-  "market_note": "Active Brooklyn shortlist for Victoria & Jackie. Rooftops called out for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease. Scorecard Sheet is the shared collab with Jackie — Love/Maybe/Pass on this site syncs once Apps Script is deployed.",
+  "market_note": "Active Brooklyn shortlist for Victoria & Jackie. Rooftops called out for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease. Scorecard Sheet is the shared collab with Jackie \u2014 Love/Maybe/Pass on this site syncs once Apps Script is deployed.",
   "listings": [
     {
       "id": "celestine",
@@ -11,22 +16,32 @@
       "name": "Celestine",
       "neighborhood": "DUMBO",
       "badge": "active",
-      "tags": ["restaurant", "outdoor", "terrace", "active"],
-      "capacity": "~75–80 seated / ~100 standing (terrace season)",
-      "outdoor": "Seasonal terrace over the East River (mid-May–late Oct)",
+      "tags": [
+        "restaurant",
+        "outdoor",
+        "terrace",
+        "active"
+      ],
+      "capacity": "~75\u201380 seated / ~100 standing (terrace season)",
+      "outdoor": "Seasonal terrace over the East River (mid-May\u2013late Oct)",
       "pricing": "Flat-fee private-event structure; package-lean",
       "ceremony_party": "Ceremony-adjacent cocktail + dinner; bridge backdrop party energy",
       "bullets": [
         "Mediterranean-influenced waterfront buyout under the Manhattan Bridge",
-        "Capacity ~75–80 seated / ~100 standing with terrace in season",
-        "Seasonal outdoor terrace — tag as outdoor/terrace, not full rooftop",
+        "Capacity ~75\u201380 seated / ~100 standing with terrace in season",
+        "Seasonal outdoor terrace \u2014 tag as outdoor/terrace, not full rooftop",
         "Flat-fee private events covering F&B + service basics",
-        "Strong package/buyout fit for ~60–90"
+        "Strong package/buyout fit for ~60\u201390"
       ],
       "listing_url": "https://www.celestinebk.com/events",
       "photo_url": "",
-      "photos": [],
-      "notes": "Active. Terrace is a terrace, not a rooftop — still outdoor gold for fall early season."
+      "photos": [
+        "images/celestine/01.webp",
+        "images/celestine/02.webp",
+        "images/celestine/03.webp"
+      ],
+      "notes": "Active. Terrace is a terrace, not a rooftop \u2014 still outdoor gold for fall early season.",
+      "photo_local": "celestine/01.webp"
     },
     {
       "id": "sunday-in-brooklyn",
@@ -34,22 +49,32 @@
       "name": "Sunday in Brooklyn",
       "neighborhood": "Williamsburg",
       "badge": "active",
-      "tags": ["restaurant", "rooftop", "outdoor", "active"],
-      "capacity": "Full buyout ~100–120 seated / ~150 standing (seasonal)",
+      "tags": [
+        "restaurant",
+        "rooftop",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Full buyout ~100\u2013120 seated / ~150 standing (seasonal)",
       "outdoor": "Enclosed rooftop garden + sun room",
       "pricing": "Buyout / multi-floor package lean",
-      "ceremony_party": "Small ceremony upstairs → multi-floor party",
+      "ceremony_party": "Small ceremony upstairs \u2192 multi-floor party",
       "bullets": [
-        "Three floors + enclosed rooftop garden — classic Brooklyn buyout",
-        "Full buyout fits ~60–90 easily; weddings up to ~150",
+        "Three floors + enclosed rooftop garden \u2014 classic Brooklyn buyout",
+        "Full buyout fits ~60\u201390 easily; weddings up to ~150",
         "Rooftop garden for cocktail hour or soft ceremony",
         "Wood-fired family-style + natural wine energy",
-        "Stairs-only access to some floors — flag for accessibility"
+        "Stairs-only access to some floors \u2014 flag for accessibility"
       ],
       "listing_url": "https://www.sundayinbrooklyn.com/private-events/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop-tagged. Strong active restaurant/buyout."
+      "photos": [
+        "images/sunday-in-brooklyn/01.jpg",
+        "images/sunday-in-brooklyn/02.jpg",
+        "images/sunday-in-brooklyn/03.jpg"
+      ],
+      "notes": "Rooftop-tagged. Strong active restaurant/buyout.",
+      "photo_local": "sunday-in-brooklyn/01.jpg"
     },
     {
       "id": "maison-may",
@@ -57,22 +82,31 @@
       "name": "Maison May",
       "neighborhood": "Fort Greene",
       "badge": "active",
-      "tags": ["restaurant", "outdoor", "active"],
-      "capacity": "Intimate brownstone — confirm for 60–90 (may flex smaller or multi-space)",
+      "tags": [
+        "restaurant",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Intimate brownstone \u2014 confirm for 60\u201390 (may flex smaller or multi-space)",
       "outdoor": "Garden extension in warmer months",
       "pricing": "Full-service hospitality; intimate package feel",
       "ceremony_party": "Ceremony-forward parlor + garden cocktail",
       "bullets": [
-        "Historic Fort Greene brownstone — gracious, not ballroom",
+        "Historic Fort Greene brownstone \u2014 gracious, not ballroom",
         "Full-service hosting for weddings & private celebrations",
         "Parlor floor for ceremony/dinner; garden for warmer months",
-        "Confirm capacity honestly against soft 60–90",
+        "Confirm capacity honestly against soft 60\u201390",
         "Anchor neighborhood energy near Mango Bay"
       ],
       "listing_url": "https://maison-may.com/private-events/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Active. Intimate — capacity due diligence required."
+      "photos": [
+        "images/maison-may/01.jpg",
+        "images/maison-may/02.jpg",
+        "images/maison-may/03.jpg"
+      ],
+      "notes": "Active. Intimate \u2014 capacity due diligence required.",
+      "photo_local": "maison-may/01.jpg"
     },
     {
       "id": "one-hotel",
@@ -80,45 +114,64 @@
       "name": "1 Hotel Brooklyn Bridge",
       "neighborhood": "DUMBO / Brooklyn Bridge Park",
       "badge": "active",
-      "tags": ["restaurant", "rooftop", "outdoor", "active", "hotel"],
+      "tags": [
+        "restaurant",
+        "rooftop",
+        "outdoor",
+        "active",
+        "hotel"
+      ],
       "capacity": "Harriet's Lounge ~150 reception; Rooftop larger; many room configs",
-      "outdoor": "Harriet's Rooftop — skyline + Bridge views; Lounge as rain plan",
-      "pricing": "Hotel event pricing — stretch/package depending on space",
+      "outdoor": "Harriet's Rooftop \u2014 skyline + Bridge views; Lounge as rain plan",
+      "pricing": "Hotel event pricing \u2014 stretch/package depending on space",
       "ceremony_party": "Rooftop party spectrum with Lounge rain plan; lodging on-site",
       "bullets": [
         "Harriet's Rooftop = hero outdoor party space with skyline views",
         "Harriet's Lounge (~2,800 sq ft) is the indoor rain plan",
         "Also Lounge/Barbuto-style private dining + hotel rooms for guests",
-        "Nature-forward 1 Hotel aesthetic — elevated Brooklyn",
+        "Nature-forward 1 Hotel aesthetic \u2014 elevated Brooklyn",
         "Anchor venue on the brief"
       ],
       "listing_url": "https://www.1hotels.com/brooklyn-bridge/gather/private-events",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop-tagged. Harriet's Rooftop + Lounge rain plan."
+      "photos": [
+        "images/one-hotel/01.jpg",
+        "images/one-hotel/02.jpg",
+        "images/one-hotel/03.jpg"
+      ],
+      "notes": "Rooftop-tagged. Harriet's Rooftop + Lounge rain plan.",
+      "photo_local": "one-hotel/01.jpg"
     },
     {
       "id": "place-des-fetes",
       "section": "restaurant",
-      "name": "Place des Fêtes",
+      "name": "Place des F\u00eates",
       "neighborhood": "Clinton Hill",
       "badge": "active",
-      "tags": ["restaurant", "active"],
+      "tags": [
+        "restaurant",
+        "active"
+      ],
       "capacity": "Full buyout up to ~90",
-      "outdoor": "None primary — candlelit indoor wine-bar vibe",
-      "pricing": "Seated dinner or cocktail packages; ~$240–300/pp cited for buyouts",
+      "outdoor": "None primary \u2014 candlelit indoor wine-bar vibe",
+      "pricing": "Seated dinner or cocktail packages; ~$240\u2013300/pp cited for buyouts",
       "ceremony_party": "Dinner-forward party; intimate ceremony stretch",
       "bullets": [
         "Clinton Hill wine bar / seasonal restaurant (Redwood Hospitality)",
-        "Full buyout ~90 — lands in the 60–90 band",
+        "Full buyout ~90 \u2014 lands in the 60\u201390 band",
         "Chef tasting / family-style + natural wine cellar",
         "Back room + L'Escala private dining for smaller footprints",
         "Warm, unfussy, neighborhood celebration energy"
       ],
       "listing_url": "https://www.pdfnyc.com/private-events/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Active restaurant buyout."
+      "photos": [
+        "images/place-des-fetes/01.jpg",
+        "images/place-des-fetes/02.jpg",
+        "images/place-des-fetes/03.jpg"
+      ],
+      "notes": "Active restaurant buyout.",
+      "photo_local": "place-des-fetes/01.jpg"
     },
     {
       "id": "mango-bay",
@@ -126,22 +179,31 @@
       "name": "Mango Bay",
       "neighborhood": "Fort Greene",
       "badge": "inquire",
-      "tags": ["restaurant", "inquire", "anchor"],
-      "capacity": "Inquire — brownstone cultural restaurant; confirm 60–90",
+      "tags": [
+        "restaurant",
+        "inquire",
+        "anchor"
+      ],
+      "capacity": "Inquire \u2014 brownstone cultural restaurant; confirm 60\u201390",
       "outdoor": "Confirm patio / outdoor options on inquire",
       "pricing": "Private event + catering inquire via events@",
       "ceremony_party": "Taste + vibe anchor; party spectrum TBD by capacity reply",
       "bullets": [
-        "Afro-Caribbean cultural restaurant — Fort Greene brownstone",
+        "Afro-Caribbean cultural restaurant \u2014 Fort Greene brownstone",
         "Taste + vibe anchor on the brief (with Bar Kabawa)",
-        "Inquire capacity honestly for soft 60–90",
+        "Inquire capacity honestly for soft 60\u201390",
         "Events: events@themangobay.com / form on site",
         "Resident-chef / cultural-experience energy"
       ],
       "listing_url": "https://themangobay.com/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Inquire capacity. Anchor taste venue."
+      "photos": [
+        "images/mango-bay/01.jpg",
+        "images/mango-bay/02.jpg",
+        "images/mango-bay/03.jpg"
+      ],
+      "notes": "Inquire capacity. Anchor taste venue.",
+      "photo_local": "mango-bay/01.jpg"
     },
     {
       "id": "smack-mellon",
@@ -149,22 +211,30 @@
       "name": "Smack Mellon",
       "neighborhood": "DUMBO",
       "badge": "active",
-      "tags": ["art", "active"],
-      "capacity": "Large gallery — 3,000 sq ft / soaring ceilings; fits 60–90+",
+      "tags": [
+        "art",
+        "active"
+      ],
+      "capacity": "Large gallery \u2014 3,000 sq ft / soaring ceilings; fits 60\u201390+",
       "outdoor": "Waterfront location; raw indoor gallery",
       "pricing": "Raw space rental + membership model; bring own vendors",
-      "ceremony_party": "Ceremony-forward art space → reception blank canvas",
+      "ceremony_party": "Ceremony-forward art space \u2192 reception blank canvas",
       "bullets": [
-        "Nonprofit gallery in the Boiler Building — 35-ft ceilings, river light",
-        "Raw space only — you bring catering, rentals, design",
+        "Nonprofit gallery in the Boiler Building \u2014 35-ft ceilings, river light",
+        "Raw space only \u2014 you bring catering, rentals, design",
         "Rents between exhibitions; membership required",
         "Across from Brooklyn Bridge Park",
-        "Blank-canvas ceremony ↔ party spectrum"
+        "Blank-canvas ceremony \u2194 party spectrum"
       ],
       "listing_url": "https://www.smackmellon.org/venue-rental/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Active art/cultural."
+      "photos": [
+        "images/smack-mellon/01.jpg",
+        "images/smack-mellon/02.jpg",
+        "images/smack-mellon/03.jpg"
+      ],
+      "notes": "Active art/cultural.",
+      "photo_local": "smack-mellon/01.jpg"
     },
     {
       "id": "art-cake",
@@ -172,22 +242,32 @@
       "name": "Art Cake",
       "neighborhood": "Sunset Park / Industry City waterfront",
       "badge": "active",
-      "tags": ["art", "rooftop", "outdoor", "active"],
-      "capacity": "Ground-floor event space + Studio 10; confirm headcount for 60–90",
-      "outdoor": "Roof deck — rooftop-tagged",
+      "tags": [
+        "art",
+        "rooftop",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Ground-floor event space + Studio 10; confirm headcount for 60\u201390",
+      "outdoor": "Roof deck \u2014 rooftop-tagged",
       "pricing": "Space rental supports artist studios; inquire info@artcake.org",
       "ceremony_party": "Gallery dinner / art party; roof deck cocktail",
       "bullets": [
-        "Converted industrial arts org — ground-floor exhibition/event space",
+        "Converted industrial arts org \u2014 ground-floor exhibition/event space",
         "Roof deck makes this a rooftop option",
         "Flexible for dinners, installs, lectures, celebrations",
-        "Self-sustaining model — rental funds artist studios",
+        "Self-sustaining model \u2014 rental funds artist studios",
         "Inquire roof + ground combo for fall"
       ],
       "listing_url": "https://artcake.org/space",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop-tagged (roof deck)."
+      "photos": [
+        "images/art-cake/01.webp",
+        "images/art-cake/02.webp",
+        "images/art-cake/03.webp"
+      ],
+      "notes": "Rooftop-tagged (roof deck).",
+      "photo_local": "art-cake/01.webp"
     },
     {
       "id": "clovers-gallery",
@@ -195,8 +275,11 @@
       "name": "Clover's Gallery",
       "neighborhood": "Brooklyn",
       "badge": "active",
-      "tags": ["art", "active"],
-      "capacity": "Gallery scale — confirm for 60–90",
+      "tags": [
+        "art",
+        "active"
+      ],
+      "capacity": "Gallery scale \u2014 confirm for 60\u201390",
       "outdoor": "Confirm on tour",
       "pricing": "Inquire gallery rental",
       "ceremony_party": "Art-forward intimate ceremony/reception",
@@ -207,10 +290,15 @@
         "Tour before scoring against buyouts",
         "Active until capacity or vibe rules it out"
       ],
-      "listing_url": "https://cloversgallery.com/",
+      "listing_url": "https://cloversbk.com/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Active art/cultural — confirm capacity."
+      "photos": [
+        "images/clovers-gallery/01.jpg",
+        "images/clovers-gallery/02.jpg",
+        "images/clovers-gallery/03.jpg"
+      ],
+      "notes": "Active art/cultural \u2014 confirm capacity. Official site cloversbk.com (cloversgallery.com unreachable).",
+      "photo_local": "clovers-gallery/01.jpg"
     },
     {
       "id": "casa-brutal",
@@ -218,22 +306,32 @@
       "name": "Casa Brutal",
       "neighborhood": "Williamsburg",
       "badge": "active",
-      "tags": ["art", "outdoor", "terrace", "active"],
-      "capacity": "Standing ~220 / seated ~120 across floors — strong for 60–90",
+      "tags": [
+        "art",
+        "outdoor",
+        "terrace",
+        "active"
+      ],
+      "capacity": "Standing ~220 / seated ~120 across floors \u2014 strong for 60\u201390",
       "outdoor": "~1,000 sq ft outdoor terrace (terrace-tagged)",
       "pricing": "Floor-by-floor or full building; industrial loft rates",
-      "ceremony_party": "Dramatic staircase ceremony → multi-floor party",
+      "ceremony_party": "Dramatic staircase ceremony \u2192 multi-floor party",
       "bullets": [
-        "Raw industrial arts venue — 7,500+ sq ft indoors + terrace",
+        "Raw industrial arts venue \u2014 7,500+ sq ft indoors + terrace",
         "Skyline / East River windows; grand staircase drama",
         "Terrace = outdoor/terrace tag (not a classic rooftop)",
-        "Fits seated 60–90 with room to breathe",
+        "Fits seated 60\u201390 with room to breathe",
         "Book via Cocoon Flex Spaces"
       ],
       "listing_url": "https://cocoonflexspaces.com/casa-brutal/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Outdoor/terrace-tagged."
+      "photos": [
+        "images/casa-brutal/01.jpg",
+        "images/casa-brutal/02.webp",
+        "images/casa-brutal/03.webp"
+      ],
+      "notes": "Outdoor/terrace-tagged.",
+      "photo_local": "casa-brutal/01.jpg"
     },
     {
       "id": "pioneer-works",
@@ -241,13 +339,17 @@
       "name": "Pioneer Works",
       "neighborhood": "Red Hook",
       "badge": "inquire",
-      "tags": ["art", "outdoor", "inquire"],
-      "capacity": "Large cultural campus — ask for smaller footprint for 60–90",
+      "tags": [
+        "art",
+        "outdoor",
+        "inquire"
+      ],
+      "capacity": "Large cultural campus \u2014 ask for smaller footprint for 60\u201390",
       "outdoor": "Garden / yard options depending on rental",
       "pricing": "Institutional rental supporting free public programs",
-      "ceremony_party": "Ceremony in garden or hall → art-world party",
+      "ceremony_party": "Ceremony in garden or hall \u2192 art-world party",
       "bullets": [
-        "Red Hook cultural center — scalable event spaces + garden",
+        "Red Hook cultural center \u2014 scalable event spaces + garden",
         "Ask explicitly for a smaller footprint (not full campus)",
         "Strong art/community energy",
         "Logistics: Red Hook transit + vendor load-in",
@@ -255,8 +357,13 @@
       ],
       "listing_url": "https://pioneerworks.org/rental",
       "photo_url": "",
-      "photos": [],
-      "notes": "Inquire smaller footprint."
+      "photos": [
+        "images/pioneer-works/01.webp",
+        "images/pioneer-works/02.webp",
+        "images/pioneer-works/03.webp"
+      ],
+      "notes": "Inquire smaller footprint.",
+      "photo_local": "pioneer-works/01.webp"
     },
     {
       "id": "mymoon",
@@ -264,22 +371,32 @@
       "name": "MyMoon",
       "neighborhood": "Williamsburg",
       "badge": "active",
-      "tags": ["rooftop", "outdoor", "restaurant", "active"],
-      "capacity": "Wedding/buyout scale — confirm exact 60–90 package",
+      "tags": [
+        "rooftop",
+        "outdoor",
+        "restaurant",
+        "active"
+      ],
+      "capacity": "Wedding/buyout scale \u2014 confirm exact 60\u201390 package",
       "outdoor": "Signature Williamsburg rooftop / terrace wedding spaces",
-      "pricing": "Wedding packages — inquire via weddings page",
-      "ceremony_party": "Rooftop ceremony ↔ dinner party under one roof",
+      "pricing": "Wedding packages \u2014 inquire via weddings page",
+      "ceremony_party": "Rooftop ceremony \u2194 dinner party under one roof",
       "bullets": [
         "Williamsburg wedding venue with dedicated weddings page",
         "Rooftop / outdoor-forward celebration spaces",
         "Built for ceremony + reception flow",
-        "Confirm fall availability and 60–90 pricing",
+        "Confirm fall availability and 60\u201390 pricing",
         "Add to rooftop shortlist alongside Sunday / Harriet's"
       ],
       "listing_url": "https://mymoonnyc.com/weddings/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop add. Active."
+      "photos": [
+        "images/mymoon/01.jpg",
+        "images/mymoon/02.jpg",
+        "images/mymoon/03.jpg"
+      ],
+      "notes": "Rooftop add. Active.",
+      "photo_local": "mymoon/01.jpg"
     },
     {
       "id": "dobbin-st",
@@ -287,22 +404,32 @@
       "name": "Dobbin St",
       "neighborhood": "Greenpoint",
       "badge": "active",
-      "tags": ["rooftop", "outdoor", "art", "active"],
-      "capacity": "Event loft + roof — confirm for soft 60–90",
+      "tags": [
+        "rooftop",
+        "outdoor",
+        "art",
+        "active"
+      ],
+      "capacity": "Event loft + roof \u2014 confirm for soft 60\u201390",
       "outdoor": "Rooftop / outdoor event capability",
-      "pricing": "Venue rental — inquire",
-      "ceremony_party": "Industrial loft ceremony → roof party",
+      "pricing": "Venue rental \u2014 inquire",
+      "ceremony_party": "Industrial loft ceremony \u2192 roof party",
       "bullets": [
         "Greenpoint event loft known for creative celebrations",
-        "Rooftop-tagged — outdoor layer for fall",
+        "Rooftop-tagged \u2014 outdoor layer for fall",
         "Flexible blank-canvas feel",
         "Confirm rain plan + capacity band",
         "Strong alternative to Williamsburg-only rooftops"
       ],
       "listing_url": "https://www.dobbinst.com/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop add. Greenpoint."
+      "photos": [
+        "images/dobbin-st/01.jpg",
+        "images/dobbin-st/02.webp",
+        "images/dobbin-st/03.webp"
+      ],
+      "notes": "Rooftop add. Greenpoint.",
+      "photo_local": "dobbin-st/01.jpg"
     },
     {
       "id": "casa-caeli",
@@ -310,8 +437,13 @@
       "name": "Casa Caeli",
       "neighborhood": "Greenpoint",
       "badge": "active",
-      "tags": ["rooftop", "outdoor", "art", "active"],
-      "capacity": "Flex space — confirm seated/standing for 60–90",
+      "tags": [
+        "rooftop",
+        "outdoor",
+        "art",
+        "active"
+      ],
+      "capacity": "Flex space \u2014 confirm seated/standing for 60\u201390",
       "outdoor": "Rooftop / outdoor-forward Cocoon space",
       "pricing": "Cocoon Flex Spaces rental rates",
       "ceremony_party": "Design-forward party spectrum with outdoor option",
@@ -320,35 +452,49 @@
         "Rooftop-tagged outdoor celebration option",
         "Minimal / design-led backdrop",
         "Compare floor plans vs Casa Brutal terrace",
-        "Good for ceremony↔cocktail without full hotel polish"
+        "Good for ceremony\u2194cocktail without full hotel polish"
       ],
       "listing_url": "https://cocoonflexspaces.com/rent-casa-caeli/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop add. Greenpoint."
+      "photos": [
+        "images/casa-caeli/01.webp",
+        "images/casa-caeli/02.webp",
+        "images/casa-caeli/03.webp"
+      ],
+      "notes": "Rooftop add. Greenpoint.",
+      "photo_local": "casa-caeli/01.webp"
     },
     {
       "id": "brooklyn-grange",
       "section": "rooftop",
-      "name": "Brooklyn Grange — Sunset Park",
+      "name": "Brooklyn Grange \u2014 Sunset Park",
       "neighborhood": "Sunset Park",
       "badge": "active",
-      "tags": ["rooftop", "outdoor", "active"],
-      "capacity": "Rooftop farm events — confirm headcount for 60–90",
-      "outdoor": "Working rooftop farm — true open-air rooftop",
+      "tags": [
+        "rooftop",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Rooftop farm events \u2014 confirm headcount for 60\u201390",
+      "outdoor": "Working rooftop farm \u2014 true open-air rooftop",
       "pricing": "Farm event rental; seasonal constraints",
-      "ceremony_party": "Ceremony under open sky → farm dinner/party",
+      "ceremony_party": "Ceremony under open sky \u2192 farm dinner/party",
       "bullets": [
-        "Working rooftop farm in Sunset Park — uniquely Brooklyn",
+        "Working rooftop farm in Sunset Park \u2014 uniquely Brooklyn",
         "True rooftop, not a terrace rename",
-        "Seasonal / weather-dependent — rain plan essential",
+        "Seasonal / weather-dependent \u2014 rain plan essential",
         "Confirm catering rules + fall availability",
         "High vibe score if guest count + weather cooperate"
       ],
       "listing_url": "https://www.brooklyngrangefarm.com/sunset-park",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop add. Farm."
+      "photos": [
+        "images/brooklyn-grange/01.webp",
+        "images/brooklyn-grange/02.webp",
+        "images/brooklyn-grange/03.webp"
+      ],
+      "notes": "Rooftop add. Farm.",
+      "photo_local": "brooklyn-grange/01.webp"
     },
     {
       "id": "elnico",
@@ -356,22 +502,32 @@
       "name": "elNico",
       "neighborhood": "Williamsburg",
       "badge": "active",
-      "tags": ["rooftop", "outdoor", "restaurant", "active"],
-      "capacity": "Private events rooftop — confirm 60–90 package",
+      "tags": [
+        "rooftop",
+        "outdoor",
+        "restaurant",
+        "active"
+      ],
+      "capacity": "Private events rooftop \u2014 confirm 60\u201390 package",
       "outdoor": "Dedicated rooftop private-events venue",
       "pricing": "Private events inquire",
       "ceremony_party": "Rooftop cocktail/dinner party spectrum",
       "bullets": [
         "Williamsburg rooftop with private-events program",
         "Purpose-built for buyouts / celebrations",
-        "Skyline energy — party-leaning",
+        "Skyline energy \u2014 party-leaning",
         "Confirm ceremony feasibility vs cocktail-only",
         "Pair with MyMoon / Sunday for Williamsburg roof tour day"
       ],
       "listing_url": "https://elnico-rooftop.com/private-events/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Rooftop add. Williamsburg."
+      "photos": [
+        "images/elnico/01.webp",
+        "images/elnico/02.webp",
+        "images/elnico/03.jpg"
+      ],
+      "notes": "Rooftop add. Williamsburg.",
+      "photo_local": "elnico/01.webp"
     },
     {
       "id": "bar-kabawa",
@@ -379,22 +535,30 @@
       "name": "Bar Kabawa",
       "neighborhood": "East Village (Momofuku)",
       "badge": "reference",
-      "tags": ["reference", "taste"],
-      "capacity": "Too small for 60–90 — taste night / buyout research only",
+      "tags": [
+        "reference",
+        "taste"
+      ],
+      "capacity": "Too small for 60\u201390 \u2014 taste night / buyout research only",
       "outdoor": "None relevant at celebration scale",
       "pricing": "Full buyout available but wrong scale",
-      "ceremony_party": "Taste anchor only — not the reception",
+      "ceremony_party": "Taste anchor only \u2014 not the reception",
       "bullets": [
-        "Caribbean daiquiri & wine bar — Paul Carmichael / Momofuku",
+        "Caribbean daiquiri & wine bar \u2014 Paul Carmichael / Momofuku",
         "Taste-night reference for the shortlist (with Mango Bay)",
-        "Too small for soft 60–90 guest celebration",
+        "Too small for soft 60\u201390 guest celebration",
         "Use for F&B inspiration / smaller pre-party",
         "hello@barkabawa.com for buyout curiosity only"
       ],
       "listing_url": "https://www.momofuku.com/restaurants/barkabawa",
       "photo_url": "",
-      "photos": [],
-      "notes": "Reference only — taste, not capacity."
+      "photos": [
+        "images/bar-kabawa/01.jpg",
+        "images/bar-kabawa/02.jpg",
+        "images/bar-kabawa/03.jpg"
+      ],
+      "notes": "Reference only \u2014 taste, not capacity.",
+      "photo_local": "bar-kabawa/01.jpg"
     },
     {
       "id": "fritz",
@@ -402,22 +566,31 @@
       "name": "Fritz",
       "neighborhood": "Fort Greene",
       "badge": "honorable",
-      "tags": ["honorable", "outdoor", "restaurant"],
-      "capacity": "Full buyout cocktail ~120; garden intimate ~20 — check 60–90 fit",
+      "tags": [
+        "honorable",
+        "outdoor",
+        "restaurant"
+      ],
+      "capacity": "Full buyout cocktail ~120; garden intimate ~20 \u2014 check 60\u201390 fit",
       "outdoor": "Covered patio + open garden",
       "pricing": "Partial or full buyout",
       "ceremony_party": "Garden cocktail / intimate dinner",
       "bullets": [
-        "1920s Berlin-inspired cocktail bar — Fort Greene",
+        "1920s Berlin-inspired cocktail bar \u2014 Fort Greene",
         "Garden + patio for outdoor layers",
-        "Honorable mention — keep on radar",
+        "Honorable mention \u2014 keep on radar",
         "Full buyout can stretch toward our count",
         "Sister to Black Forest Brooklyn"
       ],
       "listing_url": "https://www.fritznyc.com/events",
       "photo_url": "",
-      "photos": [],
-      "notes": "Honorable."
+      "photos": [
+        "images/fritz/01.webp",
+        "images/fritz/02.webp",
+        "images/fritz/03.webp"
+      ],
+      "notes": "Honorable.",
+      "photo_local": "fritz/01.webp"
     },
     {
       "id": "miss-ada",
@@ -425,22 +598,31 @@
       "name": "Miss Ada",
       "neighborhood": "Fort Greene",
       "badge": "honorable",
-      "tags": ["honorable", "outdoor", "restaurant"],
-      "capacity": "Patio buyout ~20–35; Thea sister space ~15–30 — below 60–90",
+      "tags": [
+        "honorable",
+        "outdoor",
+        "restaurant"
+      ],
+      "capacity": "Patio buyout ~20\u201335; Thea sister space ~15\u201330 \u2014 below 60\u201390",
       "outdoor": "Back patio (enclosed in winter)",
-      "pricing": "Patio / Thea private events — menu-based",
+      "pricing": "Patio / Thea private events \u2014 menu-based",
       "ceremony_party": "Rehearsal / welcome dinner scale",
       "bullets": [
-        "Mediterranean Fort Greene favorite — Chef Tomer Blechman",
-        "Honorable for welcome dinner / rehearsal, not main 60–90",
+        "Mediterranean Fort Greene favorite \u2014 Chef Tomer Blechman",
+        "Honorable for welcome dinner / rehearsal, not main 60\u201390",
         "Patio + Thea sister space for smaller gatherings",
         "Neighborhood cluster with Mango Bay / Maison May / Fritz",
         "Keep for weekend-of satellite events"
       ],
       "listing_url": "https://www.missadanyc.com/",
       "photo_url": "",
-      "photos": [],
-      "notes": "Honorable — satellite dinner scale."
+      "photos": [
+        "images/miss-ada/01.webp",
+        "images/miss-ada/02.webp",
+        "images/miss-ada/03.webp"
+      ],
+      "notes": "Honorable \u2014 satellite dinner scale.",
+      "photo_local": "miss-ada/01.webp"
     }
   ]
 }
