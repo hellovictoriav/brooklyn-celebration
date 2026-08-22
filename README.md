@@ -1,0 +1,10 @@
+# Brooklyn Celebration Shortlist
+
+Victoria & Jackie — Fall 2026 Brooklyn venues microsite (Pearl Spain aesthetic + Near Nancy’s listings/vote pattern).
+
+- **Live:** https://hellovictoriav.github.io/brooklyn-celebration/
+- **Scorecard Sheet:** https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit
+- Data: `listings.json` · UI: `index.html` + `styles.css`
+- Optional sheet sync: `apps-script/` → paste endpoint in `votes-config.json`
+
+Rooftop filter includes Sunday in Brooklyn, 1 Hotel Harriet’s, Art Cake roof deck, MyMoon, Dobbin St, Casa Caeli, Brooklyn Grange Sunset Park, elNico.

@@ -1,0 +1,1 @@
+Optional local venue photos. Add folders named by listing id (e.g. images/celestine/01.jpg) and list paths in listings.json "photos". Until then cards use warm gradient placeholders (rooftops get a distinct gradient).

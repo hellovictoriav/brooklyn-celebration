@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Victoria &amp; Jackie — Brooklyn Celebration Shortlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Fall 2026 · Brooklyn</div>
+      <h1>Victoria <em>&amp;</em> Jackie</h1>
+      <p class="sub">Celebration shortlist — soft ~60–90 guests (cost may flex count). Prefer package / buyout. Ceremony↔party spectrum informed by the space.</p>
+      <div class="brief-box">
+        <strong>Anchors:</strong> Mango Bay · Bar Kabawa <em>(taste night)</em> · 1 Hotel · Resident chef concept.<br/>
+        Collaborate in the Scorecard Sheet — Love / Maybe / Pass here once voting sync is live.
+      </div>
+      <div class="cta-row">
+        <a class="sheet-cta" id="sheetLink" href="https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit" target="_blank" rel="noopener">Open Scorecard Sheet →</a>
+        <a class="sheet-cta secondary" href="#rooftops">Jump to rooftops</a>
+      </div>
+      <div class="who-block">
+        <div class="who-label">Who are you?</div>
+        <p class="who-hint" id="whoHint">Tap your first name before you vote. Scorecard Sheet remains the primary collab with Jackie.</p>
+        <div class="who-chips" id="whoChips"></div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">Active</button>
+        <button class="chip rooftop-chip" data-filter="rooftop">Rooftop</button>
+        <button class="chip" data-filter="restaurant">Restaurants</button>
+        <button class="chip" data-filter="art">Art / cultural</button>
+        <button class="chip" data-filter="outdoor">Outdoor / terrace</button>
+        <button class="chip" data-filter="inquire">Inquire</button>
+        <button class="chip" data-filter="reference">Reference</button>
+        <button class="chip" data-filter="honorable">Honorable</button>
+      </div>
+    </header>
+
+    <p class="market-note" id="market">Loading shortlist…</p>
+
+    <div class="section-label" id="rooftops">Rooftops <span id="count-roof">…</span></div>
+    <div class="grid" id="grid-rooftop"></div>
+
+    <div class="section-label">Restaurants / buyouts <span id="count-rest">…</span></div>
+    <div class="grid" id="grid-restaurant"></div>
+
+    <div class="section-label">Art / cultural <span id="count-art">…</span></div>
+    <div class="grid" id="grid-art"></div>
+
+    <div class="dim-wrap">
+      <details class="archive" id="refDetails">
+        <summary>
+          <span>Reference &amp; honorable <span style="font-family:DM Sans,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-left:8px">taste + satellites</span></span>
+          <span class="hint">tap to expand</span>
+        </summary>
+        <div class="grid" id="grid-other" style="margin-top:8px"></div>
+      </details>
+    </div>
+
+    <div class="empty" id="empty" hidden>
+      <h3 style="font-family:Cormorant Garamond,Georgia,serif;font-size:1.4rem;color:var(--ink);margin-bottom:6px">Nothing in this filter</h3>
+      <p>Try Active or Rooftop — the shortlist is curated on purpose.</p>
+    </div>
+
+    <footer>
+      <p><em>Pearl's Brooklyn cousin</em> · estimates &amp; capacity bands are planning notes, not quotes<br/>
+      Primary collab: <a href="https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit" target="_blank" rel="noopener" style="color:var(--accent)">Scorecard Google Sheet</a>
+      · same warm family as the Spain venue site</p>
+    </footer>
+  </div>
+
+  <script>
+    const PEOPLE = [
+      { id: "Victoria", label: "Victoria" },
+      { id: "Jackie", label: "Jackie" }
+    ];
+    const DISPLAY = Object.fromEntries(PEOPLE.map((p) => [p.id, p.label]));
+    const WHO_KEY = "bk-celebration-who-v1";
+    const VOTE_KEY = "bk-celebration-votes-v1";
+    const NOTE_KEY = "bk-celebration-notes-v1";
+    const SHARED_KEY = "bk-celebration-family-votes-v1";
+    const VOTE_LABEL = { love: "Love", maybe: "Maybe", pass: "Pass" };
+    const BADGE_LABEL = { active: "Active", inquire: "Inquire", reference: "Reference", honorable: "Honorable" };
+
+    function loadJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) { return fallback; }
+    }
+    function saveJson(key, value) { localStorage.setItem(key, JSON.stringify(value)); }
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function safeUrl(url) {
+      const u = String(url || "");
+      return /^https?:\/\//i.test(u) ? u : "#";
+    }
+    function safePhotoPath(path) {
+      const p = String(path || "").replace(/\\/g, "/").replace(/^(\.\/)+/, "");
+      if (!p || p.startsWith(".") || p.includes("..")) return "";
+      if (/^https?:\/\//i.test(p)) return p;
+      if (/^images\//i.test(p)) return p;
+      return "images/" + p.replace(/^.*[\\\/]/, "");
+    }
+    function photoList(item) {
+      const out = [];
+      const seen = new Set();
+      const add = (p) => {
+        const s = safePhotoPath(p);
+        if (!s || seen.has(s)) return;
+        seen.add(s);
+        out.push(s);
+      };
+      if (Array.isArray(item.photos) && item.photos.length) item.photos.forEach(add);
+      else if (item.photo_local) add(item.photo_local);
+      if (!out.length && item.photo_url && /^https?:\/\//i.test(item.photo_url)) out.push(item.photo_url);
+      return out;
+    }
+    function placeholderClass(item, i) {
+      const tags = item.tags || [];
+      if (tags.includes("rooftop")) return "ph-roof";
+      if (tags.includes("art")) return "ph-art";
+      return ["", "ph-2", "ph-3"][i % 3];
+    }
+    function hasTag(item, t) {
+      return (item.tags || []).map(String).includes(t);
+    }
+    function isOther(item) {
+      const b = String(item.badge || "").toLowerCase();
+      return b === "reference" || b === "honorable";
+    }
+
+    let who = localStorage.getItem(WHO_KEY) || "";
+    if (!PEOPLE.some((p) => p.id === who)) who = "";
+    const localVotes = loadJson(VOTE_KEY, {});
+    const localNotes = loadJson(NOTE_KEY, {});
+    let familyVotes = loadJson(SHARED_KEY, []);
+    let endpoint = "";
+    let allListings = [];
+    let filter = "all";
+    const noteTimers = {};
+
+    const whoChips = document.getElementById("whoChips");
+    const whoHint = document.getElementById("whoHint");
+    const market = document.getElementById("market");
+    const empty = document.getElementById("empty");
+    const grids = {
+      rooftop: document.getElementById("grid-rooftop"),
+      restaurant: document.getElementById("grid-restaurant"),
+      art: document.getElementById("grid-art"),
+      other: document.getElementById("grid-other")
+    };
+
+    function setFamilyVotes(votes) {
+      familyVotes = Array.isArray(votes) ? votes : [];
+      saveJson(SHARED_KEY, familyVotes);
+    }
+    function myRecord(listingId) {
+      if (!who) return { vote: localVotes[listingId] || "", note: localNotes[listingId] || "" };
+      const rec = familyVotes.find((v) => v.name === who && String(v.listing_id) === String(listingId));
+      if (rec) return { vote: rec.vote || "", note: rec.note || "" };
+      return { vote: localVotes[listingId] || "", note: localNotes[listingId] || "" };
+    }
+    function upsertLocal(listingId, vote, note) {
+      if (vote != null) { localVotes[listingId] = vote; saveJson(VOTE_KEY, localVotes); }
+      if (note != null) { localNotes[listingId] = note; saveJson(NOTE_KEY, localNotes); }
+      if (!who) return;
+      const prev = familyVotes.find((v) => v.name === who && String(v.listing_id) === String(listingId)) || {};
+      const next = {
+        name: who,
+        listing_id: listingId,
+        vote: vote != null ? vote : (prev.vote || ""),
+        note: note != null ? note : (prev.note || ""),
+        timestamp: new Date().toISOString()
+      };
+      familyVotes = familyVotes.filter((v) => !(v.name === who && String(v.listing_id) === String(listingId)));
+      familyVotes.push(next);
+      saveJson(SHARED_KEY, familyVotes);
+    }
+    function familyHtml(listingId) {
+      const rows = familyVotes
+        .filter((v) => String(v.listing_id) === String(listingId) && (v.vote || v.note));
+      if (!rows.length) return '<div class="family-react empty-react">No shared votes yet</div>';
+      const pills = rows.filter((v) => v.vote && VOTE_LABEL[v.vote]).map((v) =>
+        '<span class="react-pill ' + esc(v.vote) + '">' + esc(DISPLAY[v.name] || v.name) + " · " + VOTE_LABEL[v.vote] + "</span>"
+      );
+      return '<div class="family-react"><div class="react-pills">' + (pills.join("") || "Notes only") + "</div></div>";
+    }
+    function renderWho() {
+      whoChips.innerHTML = PEOPLE.map((p) =>
+        '<button type="button" class="who-chip' + (who === p.id ? " active" : "") + '" data-name="' + esc(p.id) + '">' + esc(p.label) + "</button>"
+      ).join("");
+      if (endpoint) {
+        whoHint.textContent = who
+          ? ("Voting as " + (DISPLAY[who] || who) + ". Love / Maybe / Pass syncs toward the Scorecard sheet.")
+          : "Tap your first name before you vote. Reactions are shared.";
+      } else {
+        whoHint.textContent = (who ? ("Voting as " + (DISPLAY[who] || who) + ". ") : "Pick your name. ") +
+          "Votes save on this device until Apps Script is deployed — Scorecard Sheet is primary for Jackie.";
+      }
+    }
+    function passesFilter(item) {
+      const badge = String(item.badge || "active").toLowerCase();
+      if (filter === "all") return badge === "active" || badge === "inquire";
+      if (filter === "rooftop") return hasTag(item, "rooftop");
+      if (filter === "restaurant") return hasTag(item, "restaurant") && !isOther(item);
+      if (filter === "art") return hasTag(item, "art") && !isOther(item);
+      if (filter === "outdoor") return hasTag(item, "outdoor") || hasTag(item, "terrace") || hasTag(item, "rooftop");
+      if (filter === "inquire") return badge === "inquire";
+      if (filter === "reference") return badge === "reference";
+      if (filter === "honorable") return badge === "honorable";
+      return true;
+    }
+    function bucketFor(item) {
+      if (isOther(item)) return "other";
+      if (hasTag(item, "rooftop") && item.section === "rooftop") return "rooftop";
+      // Show rooftop-tagged restaurant/art ALSO in rooftop section when filter is rooftop or all
+      if (hasTag(item, "rooftop") && (filter === "rooftop" || filter === "all" || filter === "outdoor")) {
+        // Primary home: dedicated rooftop section listings go to rooftop;
+        // dual-listed ones (Sunday, 1 Hotel, Art Cake) appear in their home section AND we
+        // also put pure rooftop-section venues in rooftop grid.
+      }
+      if (item.section === "rooftop") return "rooftop";
+      if (item.section === "art") return "art";
+      if (item.section === "restaurant") return "restaurant";
+      if (item.section === "reference" || item.section === "honorable") return "other";
+      return "restaurant";
+    }
+    function cardHtml(item, i) {
+      const id = item.id || ("tmp-" + i);
+      const badge = String(item.badge || "active").toLowerCase();
+      const mine = myRecord(id);
+      const vote = mine.vote || "";
+      const note = mine.note || "";
+      const gallery = photoList(item);
+      const name = esc(item.name || "Venue");
+      const hood = esc(item.neighborhood || "Brooklyn");
+      const url = safeUrl(item.listing_url);
+      const bullets = (item.bullets || []).map((b) => "<li>" + esc(b) + "</li>").join("");
+      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant"].includes(t)).map((t) =>
+        '<span class="tag ' + esc(t) + '">' + esc(t) + "</span>"
+      ).join("");
+      const photoHtml = gallery.length
+        ? gallery.map((srcPath, pi) => {
+            const alt = name + (gallery.length > 1 ? (" photo " + (pi + 1)) : "");
+            if (pi === 0) return '<img class="carousel-slide is-active" src="' + esc(srcPath) + '" alt="' + alt + '" loading="eager" decoding="async" />';
+            return '<img class="carousel-slide" data-src="' + esc(srcPath) + '" alt="' + alt + '" loading="lazy" decoding="async" />';
+          }).join("")
+        : "";
+      const carouselControls = gallery.length > 1
+        ? '<button type="button" class="carousel-btn prev" aria-label="Previous photo">‹</button>' +
+          '<button type="button" class="carousel-btn next" aria-label="Next photo">›</button>' +
+          '<div class="carousel-count" aria-live="polite">1/' + gallery.length + "</div>" +
+          '<div class="carousel-dots" role="tablist" aria-label="Photos">' +
+            gallery.map((_, pi) => '<button type="button" class="carousel-dot' + (pi === 0 ? " is-active" : "") + '" data-idx="' + pi + '" aria-label="Photo ' + (pi + 1) + '"></button>').join("") +
+          "</div>"
+        : "";
+      return (
+        '<article class="card" data-id="' + esc(id) + '">' +
+          '<div class="photo' + (gallery.length > 1 ? " has-carousel" : "") + " " + placeholderClass(item, i) + '" data-carousel' + (gallery.length > 1 ? ' data-count="' + gallery.length + '"' : "") + ">" +
+            '<div class="carousel-track">' + photoHtml + "</div>" +
+            carouselControls +
+            '<span class="badge ' + esc(badge) + '">' + esc(BADGE_LABEL[badge] || badge) + "</span>" +
+            '<span class="photo-chip">' + hood + "</span>" +
+          "</div>" +
+          '<div class="card-body">' +
+            '<div class="meta">' + hood + (item.section === "rooftop" ? " · rooftop" : "") + "</div>" +
+            '<h2 class="name">' + name + "</h2>" +
+            (tagHtml ? '<div class="tags">' + tagHtml + "</div>" : "") +
+            (bullets ? '<ul class="bullets">' + bullets + "</ul>" : "") +
+            '<div class="facts">' +
+              "<div>Capacity · <strong>" + esc(item.capacity || "TBA") + "</strong></div>" +
+              "<div>Outdoor · <strong>" + esc(item.outdoor || "—") + "</strong></div>" +
+              "<div>Pricing lean · <strong>" + esc(item.pricing || "—") + "</strong></div>" +
+              "<div>Ceremony↔party · <strong>" + esc(item.ceremony_party || "—") + "</strong></div>" +
+            "</div>" +
+            '<div class="vote-row" data-id="' + esc(id) + '" data-address="' + name + '">' +
+              '<button type="button" class="vote love' + (vote === "love" ? " active" : "") + '" data-vote="love">Love</button>' +
+              '<button type="button" class="vote maybe' + (vote === "maybe" ? " active" : "") + '" data-vote="maybe">Maybe</button>' +
+              '<button type="button" class="vote pass' + (vote === "pass" ? " active" : "") + '" data-vote="pass">Pass</button>' +
+            "</div>" +
+            familyHtml(id) +
+            '<label>Your note <textarea class="card-note" data-note="' + esc(id) + '" data-address="' + name + '" placeholder="' + (who ? "Tour notes, capacity reply, blockers…" : "Pick your name first") + '"' + (who ? "" : " disabled") + ">" + esc(note) + "</textarea></label>" +
+            '<div class="actions">' +
+              '<a class="btn primary" href="' + url + '" target="_blank" rel="noopener">Visit / inquire →</a>' +
+            "</div>" +
+          "</div>" +
+        "</article>"
+      );
+    }
+    function render() {
+      renderWho();
+      Object.values(grids).forEach((g) => { g.innerHTML = ""; });
+      const shown = allListings.filter(passesFilter);
+      // When filter is rooftop, also open a clear rooftop-only view across sections
+      const roofItems = [];
+      const restItems = [];
+      const artItems = [];
+      const otherItems = [];
+      const seenRoof = new Set();
+
+      shown.forEach((item, i) => {
+        if (hasTag(item, "rooftop")) {
+          roofItems.push({ item, i });
+          seenRoof.add(item.id);
+        }
+        const bucket = bucketFor(item);
+        if (bucket === "other") otherItems.push({ item, i });
+        else if (bucket === "art") artItems.push({ item, i });
+        else if (bucket === "rooftop") { /* already in roofItems */ }
+        else restItems.push({ item, i });
+      });
+
+      // Dual-list: Sunday / 1 Hotel / Art Cake stay in home section too when not in pure rooftop filter
+      if (filter !== "rooftop") {
+        // restItems/artItems already from bucketFor; rooftop-section-only venues only in roof grid
+      } else {
+        // rooftop filter: only roof grid filled from roofItems; clear others
+        restItems.length = 0;
+        artItems.length = 0;
+        otherItems.length = 0;
+      }
+
+      // For "all", show rooftop-section venues only under Rooftops; restaurant/art rooftop-tagged also under their home
+      if (filter === "all" || filter === "outdoor" || filter === "inquire") {
+        // Remove dedicated rooftop-section from restaurant/art if any slipped
+      }
+
+      function fill(grid, arr) {
+        arr.forEach(({ item, i }) => {
+          grid.insertAdjacentHTML("beforeend", cardHtml(item, i));
+        });
+      }
+
+      if (filter === "reference" || filter === "honorable") {
+        fill(grids.other, shown.map((item, i) => ({ item, i })));
+        document.getElementById("refDetails").open = true;
+      } else if (filter === "rooftop") {
+        fill(grids.rooftop, roofItems);
+      } else {
+        // Build section lists carefully
+        const roofOnly = allListings.filter((x) => passesFilter(x) && (x.section === "rooftop" || (filter === "all" && hasTag(x, "rooftop"))));
+        // For all/outdoor: rooftop section shows ALL rooftop-tagged for visibility
+        const roofShow = allListings.filter((x) => passesFilter(x) && hasTag(x, "rooftop"));
+        const restShow = allListings.filter((x) => passesFilter(x) && x.section === "restaurant");
+        const artShow = allListings.filter((x) => passesFilter(x) && x.section === "art");
+        const otherShow = allListings.filter((x) => passesFilter(x) && isOther(x));
+        fill(grids.rooftop, roofShow.map((item, i) => ({ item, i })));
+        fill(grids.restaurant, restShow.map((item, i) => ({ item, i })));
+        fill(grids.art, artShow.map((item, i) => ({ item, i })));
+        fill(grids.other, otherShow.map((item, i) => ({ item, i })));
+      }
+
+      document.getElementById("count-roof").textContent = grids.rooftop.children.length + " venues";
+      document.getElementById("count-rest").textContent = grids.restaurant.children.length ? (grids.restaurant.children.length + " venues") : "";
+      document.getElementById("count-art").textContent = grids.art.children.length ? (grids.art.children.length + " venues") : "";
+
+      // Hide empty section labels
+      const roofLabel = document.getElementById("rooftops");
+      roofLabel.style.display = grids.rooftop.children.length ? "" : "none";
+      grids.rooftop.style.display = grids.rooftop.children.length ? "" : "none";
+      const restLabel = roofLabel.nextElementSibling; // not reliable
+      document.querySelectorAll(".section-label").forEach((lab) => {
+        const grid = lab.nextElementSibling;
+        if (!grid || !grid.classList.contains("grid")) return;
+        if (lab.id === "rooftops") return;
+        const hide = filter === "rooftop" || filter === "reference" || filter === "honorable" || !grid.children.length;
+        lab.style.display = hide ? "none" : "";
+        grid.style.display = hide ? "none" : "";
+      });
+      if (filter === "rooftop") {
+        roofLabel.style.display = grids.rooftop.children.length ? "" : "none";
+        grids.rooftop.style.display = grids.rooftop.children.length ? "" : "none";
+      }
+      if (filter === "reference" || filter === "honorable") {
+        document.querySelector(".dim-wrap").style.display = "";
+      }
+
+      const any = grids.rooftop.children.length + grids.restaurant.children.length + grids.art.children.length + grids.other.children.length;
+      empty.hidden = any > 0;
+    }
+
+    async function loadEndpoint() {
+      try {
+        const res = await fetch("votes-config.json", { cache: "no-store" });
+        if (!res.ok) return "";
+        const data = await res.json();
+        const url = String(data.endpoint || "").trim();
+        return /^https:\/\/script\.google\.com\//i.test(url) ? url : "";
+      } catch (e) { return ""; }
+    }
+    async function apiGet(params) {
+      if (!endpoint) return null;
+      const q = new URLSearchParams(params);
+      const res = await fetch(endpoint + "?" + q.toString(), { cache: "no-store" });
+      if (!res.ok) throw new Error("vote api " + res.status);
+      return res.json();
+    }
+    async function refreshVotes() {
+      try {
+        const data = await apiGet({ op: "list" });
+        if (data && Array.isArray(data.votes)) { setFamilyVotes(data.votes); render(); return; }
+      } catch (e) {}
+      render();
+    }
+    async function writeVote(payload) {
+      upsertLocal(payload.listing_id, payload.vote, payload.note);
+      render();
+      try {
+        const data = await apiGet({
+          op: "vote",
+          name: payload.name,
+          listing_id: payload.listing_id,
+          address: payload.address || "",
+          vote: payload.vote == null ? "" : payload.vote,
+          note: payload.note == null ? "" : payload.note,
+          action: payload.action || "vote"
+        });
+        if (data && data.ok === false) {
+          whoHint.textContent = data.error || "Vote did not save to the sheet.";
+          return;
+        }
+        if (data && Array.isArray(data.votes)) setFamilyVotes(data.votes);
+        else await refreshVotes();
+        render();
+      } catch (e) {
+        whoHint.textContent = "Saved on this device. Sheet sync offline — Scorecard link still works for Jackie.";
+      }
+    }
+
+    document.getElementById("filters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      filter = btn.dataset.filter;
+      document.querySelectorAll("#filters .chip").forEach((c) => c.classList.toggle("active", c === btn));
+      if (filter === "reference" || filter === "honorable") document.getElementById("refDetails").open = true;
+      render();
+    });
+    whoChips.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-name]");
+      if (!btn) return;
+      who = btn.dataset.name;
+      localStorage.setItem(WHO_KEY, who);
+      render();
+    });
+
+    function bindGrid(grid) {
+      grid.addEventListener("click", (e) => {
+        const btn = e.target.closest(".vote");
+        if (btn) {
+          if (!who) {
+            whoHint.textContent = "Pick your first name at the top, then vote.";
+            whoChips.scrollIntoView({ behavior: "smooth", block: "center" });
+            return;
+          }
+          const row = btn.parentElement;
+          const id = row.dataset.id;
+          const address = row.dataset.address || "";
+          const mine = myRecord(id);
+          const next = btn.dataset.vote;
+          const vote = mine.vote === next ? "" : next;
+          writeVote({ name: who, listing_id: id, address, vote, note: mine.note || "", action: "vote" });
+          return;
+        }
+        const cbtn = e.target.closest(".carousel-btn, .carousel-dot");
+        if (cbtn) {
+          e.preventDefault(); e.stopPropagation();
+          const photo = cbtn.closest("[data-carousel]");
+          if (!photo) return;
+          const cur = Number(photo.dataset.idx || 0);
+          if (cbtn.classList.contains("prev")) setCarouselIndex(photo, cur - 1);
+          else if (cbtn.classList.contains("next")) setCarouselIndex(photo, cur + 1);
+          else if (cbtn.classList.contains("carousel-dot")) setCarouselIndex(photo, Number(cbtn.dataset.idx || 0));
+          return;
+        }
+        if (e.target.closest(".carousel-btn, .carousel-dot, .badge, .photo-chip")) return;
+        const slide = e.target.closest(".carousel-slide");
+        if (!slide) return;
+        const photo = slide.closest("[data-carousel]");
+        if (!photo) return;
+        setCarouselIndex(photo, Number(photo.dataset.idx || 0) + 1);
+      });
+      grid.addEventListener("input", (e) => {
+        const ta = e.target.closest("[data-note]");
+        if (!ta || !who) return;
+        const id = ta.dataset.note;
+        upsertLocal(id, null, ta.value);
+        clearTimeout(noteTimers[id]);
+        noteTimers[id] = setTimeout(() => {
+          writeVote({
+            name: who, listing_id: id, address: ta.dataset.address || "",
+            vote: myRecord(id).vote || "", note: ta.value, action: "note"
+          });
+        }, 700);
+      });
+    }
+    Object.values(grids).forEach(bindGrid);
+
+    function setCarouselIndex(photo, idx) {
+      const slides = photo.querySelectorAll(".carousel-slide");
+      const dots = photo.querySelectorAll(".carousel-dot");
+      const count = photo.querySelector(".carousel-count");
+      const n = slides.length;
+      if (!n) return;
+      const next = ((idx % n) + n) % n;
+      slides.forEach((img, i) => {
+        const on = i === next;
+        img.classList.toggle("is-active", on);
+        if (on && img.dataset.src && !img.getAttribute("src")) {
+          img.src = img.dataset.src; img.removeAttribute("data-src");
+        }
+        if (Math.abs(i - next) === 1 && img.dataset.src && !img.getAttribute("src")) {
+          img.src = img.dataset.src; img.removeAttribute("data-src");
+        }
+      });
+      dots.forEach((d, i) => d.classList.toggle("is-active", i === next));
+      if (count) count.textContent = (next + 1) + "/" + n;
+      photo.dataset.idx = String(next);
+    }
+
+    async function boot() {
+      renderWho();
+      endpoint = await loadEndpoint();
+      try {
+        const res = await fetch("listings.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("missing");
+        const data = await res.json();
+        if (data.scorecard_url) document.getElementById("sheetLink").href = data.scorecard_url;
+        market.textContent = (data.market_note || "") + (data.updated ? " · updated " + data.updated : "");
+        allListings = Array.isArray(data.listings) ? data.listings : [];
+      } catch (err) {
+        market.textContent = "Could not load listings.json — check hosting.";
+        allListings = [];
+      }
+      await refreshVotes();
+    }
+    boot();
+  </script>
+</body>
+</html>
