@@ -1,5 +1,1 @@
-{
-  "endpoint": "",
-  "sheet_url": "https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit",
-  "note": "Paste Apps Script web-app /exec URL here after deploy (see apps-script/DEPLOY.md). Until then votes stay on-device; Scorecard Sheet is primary collab."
-}
+{"endpoint":"https://script.google.com/macros/s/AKfycbxEAbxTJksDn6Nfdj1IKXly42urmjmEBq1bieFbKlWzN1vknKv4EJBasbm_Gl1DvZxCZQ/exec","sheet_url":"https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit"}
