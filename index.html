@@ -33,6 +33,7 @@
         <button class="chip rooftop-chip" data-filter="rooftop">Rooftop</button>
         <button class="chip" data-filter="restaurant">Restaurants</button>
         <button class="chip" data-filter="art">Art / cultural</button>
+        <button class="chip" data-filter="literary">Literary</button>
         <button class="chip" data-filter="outdoor">Outdoor / terrace</button>
         <button class="chip" data-filter="inquire">Inquire</button>
         <button class="chip" data-filter="reference">Reference</button>
@@ -50,6 +51,9 @@
 
     <div class="section-label">Art / cultural <span id="count-art">…</span></div>
     <div class="grid" id="grid-art"></div>
+
+    <div class="section-label">Literary <span id="count-lit">…</span></div>
+    <div class="grid" id="grid-literary"></div>
 
     <div class="dim-wrap">
       <details class="archive" id="refDetails">
@@ -155,6 +159,7 @@
       rooftop: document.getElementById("grid-rooftop"),
       restaurant: document.getElementById("grid-restaurant"),
       art: document.getElementById("grid-art"),
+      literary: document.getElementById("grid-literary"),
       other: document.getElementById("grid-other")
     };
 
@@ -211,7 +216,8 @@
       if (filter === "all") return badge === "active" || badge === "inquire";
       if (filter === "rooftop") return hasTag(item, "rooftop");
       if (filter === "restaurant") return hasTag(item, "restaurant") && !isOther(item);
-      if (filter === "art") return hasTag(item, "art") && !isOther(item);
+      if (filter === "art") return hasTag(item, "art") && !hasTag(item, "literary") && !isOther(item);
+      if (filter === "literary") return hasTag(item, "literary");
       if (filter === "outdoor") return hasTag(item, "outdoor") || hasTag(item, "terrace") || hasTag(item, "rooftop");
       if (filter === "inquire") return badge === "inquire";
       if (filter === "reference") return badge === "reference";
@@ -228,6 +234,7 @@
         // also put pure rooftop-section venues in rooftop grid.
       }
       if (item.section === "rooftop") return "rooftop";
+      if (hasTag(item, "literary") && !isOther(item)) return "literary";
       if (item.section === "art") return "art";
       if (item.section === "restaurant") return "restaurant";
       if (item.section === "reference" || item.section === "honorable") return "other";
@@ -244,8 +251,8 @@
       const hood = esc(item.neighborhood || "Brooklyn");
       const url = safeUrl(item.listing_url);
       const bullets = (item.bullets || []).map((b) => "<li>" + esc(b) + "</li>").join("");
-      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant"].includes(t)).map((t) =>
-        '<span class="tag ' + esc(t) + '">' + esc(t) + "</span>"
+      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant","literary","micro","black-owned","queer-owned","queer-mission"].includes(t)).map((t) =>
+        '<span class="tag ' + esc(t) + '">' + esc(t.replace(/-/g, " ")) + "</span>"
       ).join("");
       const photoHtml = gallery.length
         ? gallery.map((srcPath, pi) => {
@@ -278,7 +285,10 @@
             '<div class="facts">' +
               "<div>Capacity · <strong>" + esc(item.capacity || "TBA") + "</strong></div>" +
               "<div>Outdoor · <strong>" + esc(item.outdoor || "—") + "</strong></div>" +
-              "<div>Pricing lean · <strong>" + esc(item.pricing || "—") + "</strong></div>" +
+              "<div>Pricing lean · <strong>" + esc(item.pricing_model || item.pricing || "—") + "</strong></div>" +
+              "<div class=\"fact-price\">Price · <strong>" + esc(item.price_range || item.pricing || "—") + "</strong></div>" +
+              "<div class=\"fact-reserve\">Reserve · <strong>" + esc(item.reserve_how || item.listing_url || "—") + "</strong></div>" +
+              (item.fall_2026_note ? "<div class=\"fact-fall\">Fall ’26 · <strong>" + esc(item.fall_2026_note) + "</strong></div>" : "") +
               "<div>Ceremony↔party · <strong>" + esc(item.ceremony_party || "—") + "</strong></div>" +
             "</div>" +
             '<div class="vote-row" data-id="' + esc(id) + '" data-address="' + name + '">' +
@@ -344,16 +354,20 @@
         document.getElementById("refDetails").open = true;
       } else if (filter === "rooftop") {
         fill(grids.rooftop, roofItems);
+      } else if (filter === "literary") {
+        fill(grids.literary, shown.map((item, i) => ({ item, i })));
       } else {
         // Build section lists carefully
         const roofOnly = allListings.filter((x) => passesFilter(x) && (x.section === "rooftop" || (filter === "all" && hasTag(x, "rooftop"))));
         // For all/outdoor: rooftop section shows ALL rooftop-tagged for visibility
         const roofShow = allListings.filter((x) => passesFilter(x) && hasTag(x, "rooftop"));
         const restShow = allListings.filter((x) => passesFilter(x) && x.section === "restaurant");
-        const artShow = allListings.filter((x) => passesFilter(x) && x.section === "art");
+        const litShow = allListings.filter((x) => passesFilter(x) && hasTag(x, "literary") && !isOther(x));
+        const artShow = allListings.filter((x) => passesFilter(x) && x.section === "art" && !hasTag(x, "literary"));
         const otherShow = allListings.filter((x) => passesFilter(x) && isOther(x));
         fill(grids.rooftop, roofShow.map((item, i) => ({ item, i })));
         fill(grids.restaurant, restShow.map((item, i) => ({ item, i })));
+        fill(grids.literary, litShow.map((item, i) => ({ item, i })));
         fill(grids.art, artShow.map((item, i) => ({ item, i })));
         fill(grids.other, otherShow.map((item, i) => ({ item, i })));
       }
@@ -361,6 +375,8 @@
       document.getElementById("count-roof").textContent = grids.rooftop.children.length + " venues";
       document.getElementById("count-rest").textContent = grids.restaurant.children.length ? (grids.restaurant.children.length + " venues") : "";
       document.getElementById("count-art").textContent = grids.art.children.length ? (grids.art.children.length + " venues") : "";
+      const litCount = document.getElementById("count-lit");
+      if (litCount) litCount.textContent = grids.literary.children.length ? (grids.literary.children.length + " venues") : "";
 
       // Hide empty section labels
       const roofLabel = document.getElementById("rooftops");
@@ -383,7 +399,7 @@
         document.querySelector(".dim-wrap").style.display = "";
       }
 
-      const any = grids.rooftop.children.length + grids.restaurant.children.length + grids.art.children.length + grids.other.children.length;
+      const any = grids.rooftop.children.length + grids.restaurant.children.length + grids.art.children.length + grids.literary.children.length + grids.other.children.length;
       empty.hidden = any > 0;
     }
 

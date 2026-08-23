@@ -308,6 +308,9 @@ h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
 .tag.rooftop { background: var(--green-soft); color: var(--green); }
 .tag.terrace, .tag.outdoor { background: var(--amber-soft); color: var(--amber); }
 .tag.art { background: #efe8f0; color: #6b4a6e; }
+.tag.literary { background: #e8eef6; color: #3d5a80; }
+.tag.micro { background: #ececec; color: #555; }
+.tag.black-owned, .tag.queer-owned, .tag.queer-mission { background: #f3e4e7; color: #8b3d4d; }
 .facts {
   margin-top: 4px;
   padding-top: 12px;
@@ -317,6 +320,14 @@ h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
   display: grid; gap: 5px;
 }
 .facts strong { color: var(--ink); font-weight: 600; }
+.facts .fact-price, .facts .fact-reserve, .facts .fact-fall {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.facts .fact-price strong, .facts .fact-reserve strong {
+  font-weight: 500;
+  color: #3a322c;
+}
 .vote-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
 .vote {
   border: 1px solid var(--line);

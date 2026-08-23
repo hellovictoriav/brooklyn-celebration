@@ -1,6 +1,6 @@
 {
-  "updated": "2026-08-22",
-  "brief": "Fall 2026 \u00b7 soft 60\u201390 guests (cost may flex count) \u00b7 prefer package/buyout \u00b7 ceremony\u2194party spectrum informed by space",
+  "updated": "2026-08-23",
+  "brief": "Fall 2026 · soft 60–90 guests (cost may flex count) · prefer package/buyout · ceremony↔party spectrum informed by space",
   "anchors": [
     "Mango Bay",
     "Bar Kabawa (taste)",
@@ -8,7 +8,7 @@
     "Resident chef concept"
   ],
   "scorecard_url": "https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit",
-  "market_note": "Active Brooklyn shortlist for Victoria & Jackie. Rooftops called out for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease. Scorecard Sheet is the shared collab with Jackie \u2014 Love/Maybe/Pass on this site syncs once Apps Script is deployed.",
+  "market_note": "Active Brooklyn shortlist for Victoria & Jackie. Rooftops for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease; literary bookstores/libraries as a new lane (incl. Black/queer-owned priority inquire + micro honorable). Price bands are best-effort (estimate vs confirmed) — Scorecard Sheet is shared collab with Jackie.",
   "listings": [
     {
       "id": "celestine",
@@ -22,26 +22,31 @@
         "terrace",
         "active"
       ],
-      "capacity": "~75\u201380 seated / ~100 standing (terrace season)",
-      "outdoor": "Seasonal terrace over the East River (mid-May\u2013late Oct)",
-      "pricing": "Flat-fee private-event structure; package-lean",
+      "capacity": "~75–80 seated / ~100 standing (terrace season)",
+      "outdoor": "Seasonal terrace over the East River (mid-May–late Oct)",
+      "pricing": "Flat-fee private events (no separate site fee) — estimate ~$15–25k all-in F&B depending on day/season",
       "ceremony_party": "Ceremony-adjacent cocktail + dinner; bridge backdrop party energy",
       "bullets": [
         "Mediterranean-influenced waterfront buyout under the Manhattan Bridge",
-        "Capacity ~75\u201380 seated / ~100 standing with terrace in season",
-        "Seasonal outdoor terrace \u2014 tag as outdoor/terrace, not full rooftop",
+        "Capacity ~75–80 seated / ~100 standing with terrace in season",
+        "Seasonal outdoor terrace — tag as outdoor/terrace, not full rooftop",
         "Flat-fee private events covering F&B + service basics",
-        "Strong package/buyout fit for ~60\u201390"
+        "Strong package/buyout fit for ~60–90"
       ],
       "listing_url": "https://www.celestinebk.com/events",
       "photo_url": "",
       "photos": [
-        "images/celestine/01.webp",
-        "images/celestine/02.webp",
-        "images/celestine/03.webp"
+        "images/celestine/01.jpg",
+        "images/celestine/02.jpg",
+        "images/celestine/03.jpg"
       ],
-      "notes": "Active. Terrace is a terrace, not a rooftop \u2014 still outdoor gold for fall early season.",
-      "photo_local": "celestine/01.webp"
+      "notes": "Active. Terrace is a terrace, not a rooftop — still outdoor gold for fall early season.",
+      "photo_local": "celestine/01.jpg",
+      "price_range": "Est. Flat-fee evening buyouts commonly cited ~$18k–$25k (+ tax, ~20% tip, ~4–5% admin); weekend ~$24–25k / weekday-ish ~$16–20k (Kathryn Cooper Weddings blog 2026; PartySlate). Official site publishes no $. Includes F&B for ~70 seated / ~85 standing peak per PartySlate.",
+      "pricing_model": "package",
+      "reserve_how": "https://www.celestinebk.com/events · inquire via site form / events team · (718) 522-5356 · book Fall ’26 ASAP (peak season dates fill early)",
+      "fall_2026_note": "Terrace mid-May–late Oct. Fall early still outdoor-capable. Saturdays scarce — inquire now.",
+      "price_notes": "ESTIMATE (WeddingWire/Zola/press): off-peak reception packages often cited ~$15–18k; peak/weekend ~$18–25k+. On-site ceremony fee ~$2,500. No separate room fee — flat structure covers F&B + service basics. Confirm Fall ’26 quote."
     },
     {
       "id": "sunday-in-brooklyn",
@@ -55,16 +60,16 @@
         "outdoor",
         "active"
       ],
-      "capacity": "Full buyout ~100\u2013120 seated / ~150 standing (seasonal)",
+      "capacity": "Full buyout ~100–120 seated / ~150 standing (seasonal)",
       "outdoor": "Enclosed rooftop garden + sun room",
-      "pricing": "Buyout / multi-floor package lean",
-      "ceremony_party": "Small ceremony upstairs \u2192 multi-floor party",
+      "pricing": "Full buyout F&B packages — estimate peak ~$20–30k / off-peak ~$15–20k",
+      "ceremony_party": "Small ceremony upstairs → multi-floor party",
       "bullets": [
-        "Three floors + enclosed rooftop garden \u2014 classic Brooklyn buyout",
-        "Full buyout fits ~60\u201390 easily; weddings up to ~150",
+        "Three floors + enclosed rooftop garden — classic Brooklyn buyout",
+        "Full buyout fits ~60–90 easily; weddings up to ~150",
         "Rooftop garden for cocktail hour or soft ceremony",
         "Wood-fired family-style + natural wine energy",
-        "Stairs-only access to some floors \u2014 flag for accessibility"
+        "Stairs-only access to some floors — flag for accessibility"
       ],
       "listing_url": "https://www.sundayinbrooklyn.com/private-events/",
       "photo_url": "",
@@ -74,7 +79,12 @@
         "images/sunday-in-brooklyn/03.jpg"
       ],
       "notes": "Rooftop-tagged. Strong active restaurant/buyout.",
-      "photo_local": "sunday-in-brooklyn/01.jpg"
+      "photo_local": "sunday-in-brooklyn/01.jpg",
+      "price_range": "Est. Full wedding buyout peak $20–30k / off-peak $15–20k (Zola). PartySlate (updated 2024): full F&B min dinner $14k / brunch $20k; 2nd-fl Sun Room partial ~$5k dinner / $7.5k brunch. Official 2025 events deck has no $.",
+      "pricing_model": "F&B min / package",
+      "reserve_how": "https://www.sundayinbrooklyn.com/private-events/ · events inquiry form on page · ask full buyout + rain plan for rooftop garden · Fall ’26 lead time: inquire now",
+      "fall_2026_note": "Enclosed rooftop garden = high fall demand. Book ASAP for Saturdays.",
+      "price_notes": "ESTIMATE (Zola): Full Wedding Buyout Package peak $20–30k / off-peak $15–20k for dinner-service hours; includes F&B, staffing, day-of venue coordinator. Confirm 2026 mins on their events form."
     },
     {
       "id": "maison-may",
@@ -87,15 +97,15 @@
         "outdoor",
         "active"
       ],
-      "capacity": "Intimate brownstone \u2014 confirm for 60\u201390 (may flex smaller or multi-space)",
+      "capacity": "Intimate brownstone — confirm for 60–90 (may flex smaller or multi-space)",
       "outdoor": "Garden extension in warmer months",
-      "pricing": "Full-service hospitality; intimate package feel",
+      "pricing": "Full-service brownstone packages — publish inquire (not listed)",
       "ceremony_party": "Ceremony-forward parlor + garden cocktail",
       "bullets": [
-        "Historic Fort Greene brownstone \u2014 gracious, not ballroom",
+        "Historic Fort Greene brownstone — gracious, not ballroom",
         "Full-service hosting for weddings & private celebrations",
         "Parlor floor for ceremony/dinner; garden for warmer months",
-        "Confirm capacity honestly against soft 60\u201390",
+        "Confirm capacity honestly against soft 60–90",
         "Anchor neighborhood energy near Mango Bay"
       ],
       "listing_url": "https://maison-may.com/private-events/",
@@ -105,8 +115,13 @@
         "images/maison-may/02.jpg",
         "images/maison-may/03.jpg"
       ],
-      "notes": "Active. Intimate \u2014 capacity due diligence required.",
-      "photo_local": "maison-may/01.jpg"
+      "notes": "Active. Intimate — capacity due diligence required.",
+      "photo_local": "maison-may/01.jpg",
+      "price_range": "Cited Venue FAQ: private events approx $5k–$40k before taxes. Zola wedding packages start ~$12k off-peak / $15k peak. Confirm capacity honestly for soft 60–90.",
+      "pricing_model": "package / F&B min",
+      "reserve_how": "https://maison-may.com/private-events/ · inquiry via site · tour before scoring seated vs floating 75",
+      "fall_2026_note": "Intimate brownstone — capacity diligence first. Garden usable early fall.",
+      "price_notes": "UNPUBLISHED — inquire for venue + hospitality packages. Intimate scale may need cocktail-heavy layout for ~75."
     },
     {
       "id": "one-hotel",
@@ -122,14 +137,14 @@
         "hotel"
       ],
       "capacity": "Harriet's Lounge ~150 reception; Rooftop larger; many room configs",
-      "outdoor": "Harriet's Rooftop \u2014 skyline + Bridge views; Lounge as rain plan",
-      "pricing": "Hotel event pricing \u2014 stretch/package depending on space",
+      "outdoor": "Harriet's Rooftop — skyline + Bridge views; Lounge as rain plan",
+      "pricing": "Hotel wedding packages — estimate ~$450–595/pp + ceremony $2.5–3.4k (third-party roundup)",
       "ceremony_party": "Rooftop party spectrum with Lounge rain plan; lodging on-site",
       "bullets": [
         "Harriet's Rooftop = hero outdoor party space with skyline views",
         "Harriet's Lounge (~2,800 sq ft) is the indoor rain plan",
         "Also Lounge/Barbuto-style private dining + hotel rooms for guests",
-        "Nature-forward 1 Hotel aesthetic \u2014 elevated Brooklyn",
+        "Nature-forward 1 Hotel aesthetic — elevated Brooklyn",
         "Anchor venue on the brief"
       ],
       "listing_url": "https://www.1hotels.com/brooklyn-bridge/gather/private-events",
@@ -140,12 +155,17 @@
         "images/one-hotel/03.jpg"
       ],
       "notes": "Rooftop-tagged. Harriet's Rooftop + Lounge rain plan.",
-      "photo_local": "one-hotel/01.jpg"
+      "photo_local": "one-hotel/01.jpg",
+      "price_range": "Inquire — no public private-event buyout $. Harriet's restaurant table min spends cited ~$100/pp Mon–Thu / $125/pp Fri–Sun (dining, not buyout). Holiday table packages historically from ~$3k lounge / $5k rooftop / $8k poolside (July 4 promo). Hotel RFP required for celebration pricing.",
+      "pricing_model": "venue fee / F&B min",
+      "reserve_how": "https://www.1hotels.com/brooklyn-bridge/gather/private-events · weddings: /gather/weddings · RFP via hotel sales · request intimate / non-ballroom for Fall ’26",
+      "fall_2026_note": "Anchor. Harriet's Rooftop fall evenings + Lounge rain plan — inquire immediately.",
+      "price_notes": "ESTIMATE (2025 package roundup, confirm with hotel): Sprouting/Blooming/Blossom Love ~$450–$595 per guest + ceremony fees ~$2,500–$3,400. Harriet’s Lounge/Rooftop F&B minimums vary by space — expect luxury-hotel totals. Tax + service (~24%) on top. Not a bargain lane."
     },
     {
       "id": "place-des-fetes",
       "section": "restaurant",
-      "name": "Place des F\u00eates",
+      "name": "Place des Fêtes",
       "neighborhood": "Clinton Hill",
       "badge": "active",
       "tags": [
@@ -153,12 +173,12 @@
         "active"
       ],
       "capacity": "Full buyout up to ~90",
-      "outdoor": "None primary \u2014 candlelit indoor wine-bar vibe",
-      "pricing": "Seated dinner or cocktail packages; ~$240\u2013300/pp cited for buyouts",
+      "outdoor": "None primary — candlelit indoor wine-bar vibe",
+      "pricing": "Buyout packages — estimate ~$240–300/pp or cited packages from ~$9–10k+",
       "ceremony_party": "Dinner-forward party; intimate ceremony stretch",
       "bullets": [
         "Clinton Hill wine bar / seasonal restaurant (Redwood Hospitality)",
-        "Full buyout ~90 \u2014 lands in the 60\u201390 band",
+        "Full buyout ~90 — lands in the 60–90 band",
         "Chef tasting / family-style + natural wine cellar",
         "Back room + L'Escala private dining for smaller footprints",
         "Warm, unfussy, neighborhood celebration energy"
@@ -171,7 +191,12 @@
         "images/place-des-fetes/03.jpg"
       ],
       "notes": "Active restaurant buyout.",
-      "photo_local": "place-des-fetes/01.jpg"
+      "photo_local": "place-des-fetes/01.jpg",
+      "price_range": "Est. Seated packages often cited $240–300/pp (Eventective; Infatuation/Postcard ~$240/pp for 4 courses + unlimited beer/wine). Zola full wedding start ~$8,820 off-peak / $10,080 peak. Official site: no $. Full seated buyout ~50; standing cocktail ~100.",
+      "pricing_model": "package",
+      "reserve_how": "https://www.pdfnyc.com/private-events/ · inquiry form · ask cocktail ~75 vs seated buyout",
+      "fall_2026_note": "Seated full buyout below soft 60–90 — use cocktail buyout or flex count. Fall Saturdays: inquire now.",
+      "price_notes": "ESTIMATE from prior shortlist notes + public chatter: seated dinner or cocktail packages; ~$240–300/pp often cited. Confirm current Redwood Hospitality buyout mins."
     },
     {
       "id": "mango-bay",
@@ -184,14 +209,14 @@
         "inquire",
         "anchor"
       ],
-      "capacity": "Inquire \u2014 brownstone cultural restaurant; confirm 60\u201390",
+      "capacity": "Inquire — brownstone cultural restaurant; confirm 60–90",
       "outdoor": "Confirm patio / outdoor options on inquire",
-      "pricing": "Private event + catering inquire via events@",
+      "pricing": "Private event + catering — inquire (unpublished)",
       "ceremony_party": "Taste + vibe anchor; party spectrum TBD by capacity reply",
       "bullets": [
-        "Afro-Caribbean cultural restaurant \u2014 Fort Greene brownstone",
+        "Afro-Caribbean cultural restaurant — Fort Greene brownstone",
         "Taste + vibe anchor on the brief (with Bar Kabawa)",
-        "Inquire capacity honestly for soft 60\u201390",
+        "Inquire capacity honestly for soft 60–90",
         "Events: events@themangobay.com / form on site",
         "Resident-chef / cultural-experience energy"
       ],
@@ -203,7 +228,12 @@
         "images/mango-bay/03.jpg"
       ],
       "notes": "Inquire capacity. Anchor taste venue.",
-      "photo_local": "mango-bay/01.jpg"
+      "photo_local": "mango-bay/01.jpg",
+      "price_range": "Inquire — no public rates.",
+      "pricing_model": "unknown",
+      "reserve_how": "https://themangobay.com/ · events@themangobay.com · site form · lead with soft 60–90 / Fall ’26 date holds",
+      "fall_2026_note": "Taste/vibe anchor. Capacity for 60–90 unknown — inquire before scoring.",
+      "price_notes": "UNPUBLISHED — cultural restaurant buyout/catering custom. Capacity for ~75 still TBD."
     },
     {
       "id": "smack-mellon",
@@ -215,16 +245,16 @@
         "art",
         "active"
       ],
-      "capacity": "Large gallery \u2014 3,000 sq ft / soaring ceilings; fits 60\u201390+",
+      "capacity": "Large gallery — 3,000 sq ft / soaring ceilings; fits 60–90+",
       "outdoor": "Waterfront location; raw indoor gallery",
-      "pricing": "Raw space rental + membership model; bring own vendors",
-      "ceremony_party": "Ceremony-forward art space \u2192 reception blank canvas",
+      "pricing": "Raw gallery rental + membership — inquire fee schedule",
+      "ceremony_party": "Ceremony-forward art space → reception blank canvas",
       "bullets": [
-        "Nonprofit gallery in the Boiler Building \u2014 35-ft ceilings, river light",
-        "Raw space only \u2014 you bring catering, rentals, design",
+        "Nonprofit gallery in the Boiler Building — 35-ft ceilings, river light",
+        "Raw space only — you bring catering, rentals, design",
         "Rents between exhibitions; membership required",
         "Across from Brooklyn Bridge Park",
-        "Blank-canvas ceremony \u2194 party spectrum"
+        "Blank-canvas ceremony ↔ party spectrum"
       ],
       "listing_url": "https://www.smackmellon.org/venue-rental/",
       "photo_url": "",
@@ -234,7 +264,12 @@
         "images/smack-mellon/03.jpg"
       ],
       "notes": "Active art/cultural.",
-      "photo_local": "smack-mellon/01.jpg"
+      "photo_local": "smack-mellon/01.jpg",
+      "price_range": "Cited Published short pkgs: Proposal/elopement $1,500 (90 min, ≤12); ceremony/cocktail $3,000 (3 hr, ≤70). Full day (12 hr) = membership + rental. Membership gates: Associate $4,000 (weekday), Sponsor $5,500 (Fri/Sun), Benefactor $6,500 (Sat). Rental fee on top — inquire (older PartySlate/decks cite ~$1k–$2.5k rental; TPA $2,350 if >74 guests).",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.smackmellon.org/venue-rental/ · inquire via venue rental page · ask exhibition-gap dates Fall ’26",
+      "fall_2026_note": "Only between exhibitions. No soft holds — signed contract + membership + rental payment to reserve. Fall gaps critical.",
+      "price_notes": "UNPUBLISHED site fee; nonprofit gallery rental between exhibitions. You bring catering/rentals/design. Membership required — confirm annual cost + space fee for Fall ’26 exhibition gap."
     },
     {
       "id": "art-cake",
@@ -248,26 +283,31 @@
         "outdoor",
         "active"
       ],
-      "capacity": "Ground-floor event space + Studio 10; confirm headcount for 60\u201390",
-      "outdoor": "Roof deck \u2014 rooftop-tagged",
-      "pricing": "Space rental supports artist studios; inquire info@artcake.org",
+      "capacity": "Ground-floor event space + Studio 10; confirm headcount for 60–90",
+      "outdoor": "Roof deck — rooftop-tagged",
+      "pricing": "Artist-run space rental — inquire (info@artcake.org)",
       "ceremony_party": "Gallery dinner / art party; roof deck cocktail",
       "bullets": [
-        "Converted industrial arts org \u2014 ground-floor exhibition/event space",
+        "Converted industrial arts org — ground-floor exhibition/event space",
         "Roof deck makes this a rooftop option",
         "Flexible for dinners, installs, lectures, celebrations",
-        "Self-sustaining model \u2014 rental funds artist studios",
+        "Self-sustaining model — rental funds artist studios",
         "Inquire roof + ground combo for fall"
       ],
       "listing_url": "https://artcake.org/space",
       "photo_url": "",
       "photos": [
-        "images/art-cake/01.webp",
+        "images/art-cake/01.jpg",
         "images/art-cake/02.webp",
-        "images/art-cake/03.webp"
+        "images/art-cake/03.jpg"
       ],
       "notes": "Rooftop-tagged (roof deck).",
-      "photo_local": "art-cake/01.webp"
+      "photo_local": "art-cake/01.jpg",
+      "price_range": "Inquire — no public rates. Ground floor + Studio 10 + roof deck (warmer months).",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://artcake.org/space · info@artcake.org · ask Fall exhibition windows + roof access",
+      "fall_2026_note": "Confirm roof+ground combo and rain plan for fall. DIY vendors.",
+      "price_notes": "UNPUBLISHED — rental supports artist studios. Confirm roof deck + ground combo pricing."
     },
     {
       "id": "clovers-gallery",
@@ -279,9 +319,9 @@
         "art",
         "active"
       ],
-      "capacity": "Gallery scale \u2014 confirm for 60\u201390",
+      "capacity": "Gallery scale — confirm for 60–90",
       "outdoor": "Confirm on tour",
-      "pricing": "Inquire gallery rental",
+      "pricing": "Gallery loft rental — quote-based (unpublished)",
       "ceremony_party": "Art-forward intimate ceremony/reception",
       "bullets": [
         "Gallery setting for a design-led celebration",
@@ -297,8 +337,13 @@
         "images/clovers-gallery/02.jpg",
         "images/clovers-gallery/03.jpg"
       ],
-      "notes": "Active art/cultural \u2014 confirm capacity. Official site cloversbk.com (cloversgallery.com unreachable).",
-      "photo_local": "clovers-gallery/01.jpg"
+      "notes": "Active art/cultural — confirm capacity. Official site cloversbk.com (cloversgallery.com unreachable).",
+      "photo_local": "clovers-gallery/01.jpg",
+      "price_range": "Inquire — no official $. ~2,000 sq ft; third parties cite ~80 seated / ~100–125 cocktail. WeddingWire/aggregators sometimes show starting figures ~$4.5k–$12.5k (unverified).",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://cloversbk.com/ · inquire via site · tour for 75 fit",
+      "fall_2026_note": "Confirm capacity vs 60–90. FAQ: no limit how far out you book; cancel/refund within 6-month window.",
+      "price_notes": "UNPUBLISHED — quote for ~80 seated / ~125 cocktail. Outside catering typical."
     },
     {
       "id": "casa-brutal",
@@ -312,15 +357,15 @@
         "terrace",
         "active"
       ],
-      "capacity": "Standing ~220 / seated ~120 across floors \u2014 strong for 60\u201390",
+      "capacity": "Standing ~220 / seated ~120 across floors — strong for 60–90",
       "outdoor": "~1,000 sq ft outdoor terrace (terrace-tagged)",
-      "pricing": "Floor-by-floor or full building; industrial loft rates",
-      "ceremony_party": "Dramatic staircase ceremony \u2192 multi-floor party",
+      "pricing": "Hourly / floor rental — estimate ~$12–15k+ venue before F&B for full evening (press/aggregator)",
+      "ceremony_party": "Dramatic staircase ceremony → multi-floor party",
       "bullets": [
-        "Raw industrial arts venue \u2014 7,500+ sq ft indoors + terrace",
+        "Raw industrial arts venue — 7,500+ sq ft indoors + terrace",
         "Skyline / East River windows; grand staircase drama",
         "Terrace = outdoor/terrace tag (not a classic rooftop)",
-        "Fits seated 60\u201390 with room to breathe",
+        "Fits seated 60–90 with room to breathe",
         "Book via Cocoon Flex Spaces"
       ],
       "listing_url": "https://cocoonflexspaces.com/casa-brutal/",
@@ -328,10 +373,15 @@
       "photos": [
         "images/casa-brutal/01.jpg",
         "images/casa-brutal/02.webp",
-        "images/casa-brutal/03.webp"
+        "images/casa-brutal/03.jpg"
       ],
       "notes": "Outdoor/terrace-tagged.",
-      "photo_local": "casa-brutal/01.jpg"
+      "photo_local": "casa-brutal/01.jpg",
+      "price_range": "Cited Published Cocoon private-event hourly (ground-floor start): 1–14 $1,050/hr; 15–25 $1,155; 26–34 $1,260; 36–60 $1,365; 61–80 $1,470; 81–100 $1,680 + cleaning + Casa Manager; 8 hr min. Multi-floor / terrace = higher (quote).",
+      "pricing_model": "hourly",
+      "reserve_how": "https://cocoonflexspaces.com/casa-brutal/ · book via Cocoon · ask exhibition schedule + terrace for Fall",
+      "fall_2026_note": "60–90 → $1,470–$1,680/hr tier (~$11.8k–$13.4k/8hr before fees/extra floors). Fall weekends: book soon.",
+      "price_notes": "ESTIMATE from Cocoon Flex Spaces chatter — floor-by-floor or full building; industrial loft rates. BYO catering. Confirm 2026 rate card."
     },
     {
       "id": "pioneer-works",
@@ -344,12 +394,12 @@
         "outdoor",
         "inquire"
       ],
-      "capacity": "Large cultural campus \u2014 ask for smaller footprint for 60\u201390",
+      "capacity": "Large cultural campus — ask for smaller footprint for 60–90",
       "outdoor": "Garden / yard options depending on rental",
-      "pricing": "Institutional rental supporting free public programs",
-      "ceremony_party": "Ceremony in garden or hall \u2192 art-world party",
+      "pricing": "Institutional day rates — historically wide (~$10–38k before F&B cited); negotiate smaller footprint",
+      "ceremony_party": "Ceremony in garden or hall → art-world party",
       "bullets": [
-        "Red Hook cultural center \u2014 scalable event spaces + garden",
+        "Red Hook cultural center — scalable event spaces + garden",
         "Ask explicitly for a smaller footprint (not full campus)",
         "Strong art/community energy",
         "Logistics: Red Hook transit + vendor load-in",
@@ -363,7 +413,12 @@
         "images/pioneer-works/03.webp"
       ],
       "notes": "Inquire smaller footprint.",
-      "photo_local": "pioneer-works/01.webp"
+      "photo_local": "pioneer-works/01.webp",
+      "price_range": "Est. Aggregators: daily rentals ~$10k–$38k (PartySlate) / $10k–$50k (Eventective); nonprofits −20%. Official rentals page: no $. Ask smaller footprint (campus oversized for 60–90).",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://pioneerworks.org/rental · inquire rentals · explicitly request smaller footprint for soft 60–90 · Fall ’26 logistics (Red Hook) flag early",
+      "fall_2026_note": "Red Hook transit/load-in. Inquire smaller hall/garden before scoring as primary.",
+      "price_notes": "ESTIMATE / historical range — Main Hall oversized for us; ask North Hall / garden-led ~75. Rental supports free public programs."
     },
     {
       "id": "mymoon",
@@ -377,15 +432,15 @@
         "restaurant",
         "active"
       ],
-      "capacity": "Wedding/buyout scale \u2014 confirm exact 60\u201390 package",
+      "capacity": "Wedding/buyout scale — confirm exact 60–90 package",
       "outdoor": "Signature Williamsburg rooftop / terrace wedding spaces",
-      "pricing": "Wedding packages \u2014 inquire via weddings page",
-      "ceremony_party": "Rooftop ceremony \u2194 dinner party under one roof",
+      "pricing": "Wedding F&B packages — estimate peak mins ~$14.5–16.5k (prior shortlist)",
+      "ceremony_party": "Rooftop ceremony ↔ dinner party under one roof",
       "bullets": [
         "Williamsburg wedding venue with dedicated weddings page",
         "Rooftop / outdoor-forward celebration spaces",
         "Built for ceremony + reception flow",
-        "Confirm fall availability and 60\u201390 pricing",
+        "Confirm fall availability and 60–90 pricing",
         "Add to rooftop shortlist alongside Sunday / Harriet's"
       ],
       "listing_url": "https://mymoonnyc.com/weddings/",
@@ -396,7 +451,12 @@
         "images/mymoon/03.jpg"
       ],
       "notes": "Rooftop add. Active.",
-      "photo_local": "mymoon/01.jpg"
+      "photo_local": "mymoon/01.jpg",
+      "price_range": "Est. WeddingWire/Zola 2026: packages start ~$14,500 off-peak / $16,500 peak; couples often ~$25k–$40k; ceremony add ~$1,700. Zola notes ~$250/pp off-peak with $14.5k min. Official weddings page: no $.",
+      "pricing_model": "package",
+      "reserve_how": "https://mymoonnyc.com/weddings/ · weddings inquiry · ask Fall weather contingency + 75 package",
+      "fall_2026_note": "Purpose-built wedding + retractable-roof courtyard. Fall = peak — inquire immediately.",
+      "price_notes": "ESTIMATE from prior scorecard notes — planted all-weather deck with retractable roof helps Fall. Confirm 2026 wedding package menu."
     },
     {
       "id": "dobbin-st",
@@ -410,13 +470,13 @@
         "art",
         "active"
       ],
-      "capacity": "Event loft + roof \u2014 confirm for soft 60\u201390",
+      "capacity": "Event loft + roof — confirm for soft 60–90",
       "outdoor": "Rooftop / outdoor event capability",
-      "pricing": "Venue rental \u2014 inquire",
-      "ceremony_party": "Industrial loft ceremony \u2192 roof party",
+      "pricing": "Venue rental — estimate Fall Sat ~$12.5k (+ F&B) from prior notes",
+      "ceremony_party": "Industrial loft ceremony → roof party",
       "bullets": [
         "Greenpoint event loft known for creative celebrations",
-        "Rooftop-tagged \u2014 outdoor layer for fall",
+        "Rooftop-tagged — outdoor layer for fall",
         "Flexible blank-canvas feel",
         "Confirm rain plan + capacity band",
         "Strong alternative to Williamsburg-only rooftops"
@@ -425,11 +485,16 @@
       "photo_url": "",
       "photos": [
         "images/dobbin-st/01.jpg",
-        "images/dobbin-st/02.webp",
-        "images/dobbin-st/03.webp"
+        "images/dobbin-st/02.jpg",
+        "images/dobbin-st/03.jpg"
       ],
       "notes": "Rooftop add. Greenpoint.",
-      "photo_local": "dobbin-st/01.jpg"
+      "photo_local": "dobbin-st/01.jpg",
+      "price_range": "Cited Official 2026 space rental: Jan–Mar Mon–Thu $7,500 / Fri&Sun $8,000 / Sat $9,000; Apr/Jul/Aug/Nov/Dec Mon–Thu $9,500 / Fri&Sun $10,200 / Sat $11,000; May/Jun/Sep/Oct Mon–Thu $10,000 / Fri&Sun $11,500 / Sat $12,500. + tax; exclusive bar separate; 50% deposit + $1,000 security.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.dobbinst.com/ · inquire via site · ask Fall Sat rate + roof + indoor dinner flow",
+      "fall_2026_note": "Sep/Oct = peak tier; Saturday $12,500 space only before bar/catering.",
+      "price_notes": "ESTIMATE — Greenpoint loft + skyline rooftop. Strong indoor rain plan. Confirm 2026 Saturday rate card."
     },
     {
       "id": "casa-caeli",
@@ -443,31 +508,36 @@
         "art",
         "active"
       ],
-      "capacity": "Flex space \u2014 confirm seated/standing for 60\u201390",
+      "capacity": "Flex space — confirm seated/standing for 60–90",
       "outdoor": "Rooftop / outdoor-forward Cocoon space",
-      "pricing": "Cocoon Flex Spaces rental rates",
+      "pricing": "Hourly Cocoon rate — estimate ~$945/hr at 51–75 guests (6h min) + BYO F&B",
       "ceremony_party": "Design-forward party spectrum with outdoor option",
       "bullets": [
         "Greenpoint flex venue via Cocoon (same family as Casa Brutal)",
         "Rooftop-tagged outdoor celebration option",
         "Minimal / design-led backdrop",
         "Compare floor plans vs Casa Brutal terrace",
-        "Good for ceremony\u2194cocktail without full hotel polish"
+        "Good for ceremony↔cocktail without full hotel polish"
       ],
       "listing_url": "https://cocoonflexspaces.com/rent-casa-caeli/",
       "photo_url": "",
       "photos": [
         "images/casa-caeli/01.webp",
-        "images/casa-caeli/02.webp",
-        "images/casa-caeli/03.webp"
+        "images/casa-caeli/02.jpg",
+        "images/casa-caeli/03.jpg"
       ],
       "notes": "Rooftop add. Greenpoint.",
-      "photo_local": "casa-caeli/01.webp"
+      "photo_local": "casa-caeli/01.webp",
+      "price_range": "Cited Published Cocoon private-event hourly: 1–14 $675/hr; 15–24 $745; 25–34 $810; 35–50 $880; 51–75 $945 + cleaning + Casa Manager; 6 hr min for events. Cap 75 ppl.",
+      "pricing_model": "hourly",
+      "reserve_how": "https://cocoonflexspaces.com/rent-casa-caeli/ · Cocoon booking · compare vs Casa Brutal terrace",
+      "fall_2026_note": "Max 75 clips soft-90 top. Rooftop included. Book fall weekends soon.",
+      "price_notes": "ESTIMATE from prior Cocoon notes — exact headcount fit at max 75. Confirm current hourly + minimum hours."
     },
     {
       "id": "brooklyn-grange",
       "section": "rooftop",
-      "name": "Brooklyn Grange \u2014 Sunset Park",
+      "name": "Brooklyn Grange — Sunset Park",
       "neighborhood": "Sunset Park",
       "badge": "active",
       "tags": [
@@ -475,26 +545,31 @@
         "outdoor",
         "active"
       ],
-      "capacity": "Rooftop farm events \u2014 confirm headcount for 60\u201390",
-      "outdoor": "Working rooftop farm \u2014 true open-air rooftop",
-      "pricing": "Farm event rental; seasonal constraints",
-      "ceremony_party": "Ceremony under open sky \u2192 farm dinner/party",
+      "capacity": "Rooftop farm events — confirm headcount for 60–90",
+      "outdoor": "Working rooftop farm — true open-air rooftop",
+      "pricing": "Farm rooftop rental — estimate ~$8.5–13.5k venue class (confirm 2026)",
+      "ceremony_party": "Ceremony under open sky → farm dinner/party",
       "bullets": [
-        "Working rooftop farm in Sunset Park \u2014 uniquely Brooklyn",
+        "Working rooftop farm in Sunset Park — uniquely Brooklyn",
         "True rooftop, not a terrace rename",
-        "Seasonal / weather-dependent \u2014 rain plan essential",
+        "Seasonal / weather-dependent — rain plan essential",
         "Confirm catering rules + fall availability",
         "High vibe score if guest count + weather cooperate"
       ],
       "listing_url": "https://www.brooklyngrangefarm.com/sunset-park",
       "photo_url": "",
       "photos": [
-        "images/brooklyn-grange/01.webp",
-        "images/brooklyn-grange/02.webp",
-        "images/brooklyn-grange/03.webp"
+        "images/brooklyn-grange/01.jpg",
+        "images/brooklyn-grange/02.jpg",
+        "images/brooklyn-grange/03.jpg"
       ],
       "notes": "Rooftop add. Farm.",
-      "photo_local": "brooklyn-grange/01.webp"
+      "photo_local": "brooklyn-grange/01.jpg",
+      "price_range": "Est. Site fee commonly cited ~$8,500 winter (Nov–Apr) / ~$13,500–$14,250 peak (May–Oct) + tax (planner blogs; Knot start $14,250). In-house beverage packages often ~$50–90/pp. Catering separate. Confirm current Private Event Deck.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.brooklyngrangefarm.com/sunset-park · events inquire on site · rain plan essential for Fall",
+      "fall_2026_note": "True open-air farm + indoor Hall rain plan. Fall = peak rates. Book now.",
+      "price_notes": "ESTIMATE — working farm rooftop + indoor Hall. Seasonal/weather-dependent. Confirm catering rules + which farm (Sunset Park vs Navy Yard)."
     },
     {
       "id": "elnico",
@@ -508,14 +583,14 @@
         "restaurant",
         "active"
       ],
-      "capacity": "Private events rooftop \u2014 confirm 60\u201390 package",
+      "capacity": "Private events rooftop — confirm 60–90 package",
       "outdoor": "Dedicated rooftop private-events venue",
-      "pricing": "Private events inquire",
+      "pricing": "Rooftop private events — F&B min / buyout inquire (unpublished)",
       "ceremony_party": "Rooftop cocktail/dinner party spectrum",
       "bullets": [
         "Williamsburg rooftop with private-events program",
         "Purpose-built for buyouts / celebrations",
-        "Skyline energy \u2014 party-leaning",
+        "Skyline energy — party-leaning",
         "Confirm ceremony feasibility vs cocktail-only",
         "Pair with MyMoon / Sunday for Williamsburg roof tour day"
       ],
@@ -527,7 +602,208 @@
         "images/elnico/03.jpg"
       ],
       "notes": "Rooftop add. Williamsburg.",
-      "photo_local": "elnico/01.webp"
+      "photo_local": "elnico/01.webp",
+      "price_range": "Est. WeddingWire cites starting ~$15,000 (off-peak) / ~$20,000 (peak); min ~40 guests. Official site: no $. Spaces: Terrace 40 / Greenhouse 75 / full buyout 250.",
+      "pricing_model": "package / F&B min",
+      "reserve_how": "https://elnico-rooftop.com/private-events/ · private events form · pair tour with MyMoon / Sunday",
+      "fall_2026_note": "Full buyout fits 60–90; Greenhouse alone ~75. Book early for fall weekends.",
+      "price_notes": "UNPUBLISHED — Greenhouse PDR ~75 cited as sweet spot; terrace smaller. Ask greenhouse as Fall backup."
+    },
+    {
+      "id": "gladys",
+      "section": "art",
+      "name": "Gladys Books & Wine",
+      "neighborhood": "Bed-Stuy",
+      "badge": "inquire",
+      "tags": [
+        "literary",
+        "art",
+        "active",
+        "inquire",
+        "black-owned",
+        "queer-owned"
+      ],
+      "capacity": "Intimate — inquire (satellite / reading night; not main 60–90)",
+      "outdoor": "None noted",
+      "pricing": "Inquire — no public rates",
+      "ceremony_party": "Mission-aligned cocktail / reading; not main reception scale",
+      "bullets": [
+        "Black lesbian–owned bookstore + wine bar on Malcolm X Blvd",
+        "Priority B/Q literary lead — Tiffany Dockery",
+        "Private events for Black queer community; limited free community events",
+        "Best as intimate satellite / reading night, not soft 60–90 main",
+        "Host form on site · hello@gladysbooksandwine.com"
+      ],
+      "listing_url": "https://www.gladysbooksandwine.com/pages/host-an-event-at-gladys",
+      "photo_url": "",
+      "photos": [
+        "images/gladys/01.jpg",
+        "images/gladys/02.jpg",
+        "images/gladys/03.jpg"
+      ],
+      "notes": "Literary add — inquire capacity. Mission-aligned satellite.",
+      "photo_local": "gladys/01.jpg",
+      "ownership": "Black lesbian–owned",
+      "price_range": "Inquire — no public rates. Mission-aligned private events (Black queer community); they note limited free community events.",
+      "pricing_model": "unknown",
+      "reserve_how": "https://www.gladysbooksandwine.com/pages/events · host form https://www.gladysbooksandwine.com/pages/host-an-event-at-gladys · hello@gladysbooksandwine.com · 306 Malcolm X Blvd, Bed-Stuy",
+      "fall_2026_note": "Literary add — intimate satellite / reading night, not main 60–90.",
+      "price_notes": "Inquire — no public rates"
+    },
+    {
+      "id": "center-for-fiction",
+      "section": "art",
+      "name": "Center for Fiction",
+      "neighborhood": "Fort Greene",
+      "badge": "active",
+      "tags": [
+        "literary",
+        "art",
+        "outdoor",
+        "terrace",
+        "active"
+      ],
+      "capacity": "Auditorium ~140 lecture; Members Lounge + 2nd floor + terrace for ~75–100",
+      "outdoor": "2nd-floor terrace",
+      "pricing": "Market-rate space rental — inquire",
+      "ceremony_party": "Ceremony + reception literary institutional fit",
+      "bullets": [
+        "Literary nonprofit at 15 Lafayette Ave, Fort Greene",
+        "Members Lounge, full 2nd floor, terrace — ceremony/reception candidate",
+        "Not B/Q-owned; strong literary fit near Mango Bay / Maison May",
+        "Confirm catering rules + Fall ’26 availability now",
+        "Space rentals page is the booking path"
+      ],
+      "listing_url": "https://centerforfiction.org/the-center/space-rentals/",
+      "photo_url": "",
+      "photos": [
+        "images/center-for-fiction/01.jpg",
+        "images/center-for-fiction/02.jpg",
+        "images/center-for-fiction/03.jpg"
+      ],
+      "notes": "Active literary — institutional scale.",
+      "photo_local": "center-for-fiction/01.jpg",
+      "ownership": "Literary nonprofit (not B/Q-owned)",
+      "price_range": "Inquire market-rate space rentals (auditorium ~140 lecture format; Members Lounge + full 2nd floor + terrace). Aggregators cite ~$500–$1,500 (unreliable). Official: no $ on public pages fetched.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://centerforfiction.org/the-center/space-rentals/ · https://centerforfiction.org/visit/ · 15 Lafayette Ave, Fort Greene — inquire via space-rentals page contact",
+      "fall_2026_note": "Strong literary ceremony/reception candidate at institutional scale; confirm catering + fall availability now.",
+      "price_notes": "Market-rate space rental — inquire"
+    },
+    {
+      "id": "powerhouse-arena",
+      "section": "art",
+      "name": "POWERHOUSE Arena",
+      "neighborhood": "DUMBO",
+      "badge": "active",
+      "tags": [
+        "literary",
+        "art",
+        "active"
+      ],
+      "capacity": "Main Floor + Lounge — seats up to ~150; fits 60–90",
+      "outdoor": "Indoor (terrace claims unverified)",
+      "pricing": "Venue rental inquire — furniture not included",
+      "ceremony_party": "Ceremony + party in bookstore event hall",
+      "bullets": [
+        "5,000 sq ft Main Floor + 800 sq ft Lounge, 8 hrs + house sound/DJ",
+        "Outside caterers OK — strong operational win",
+        "Not B/Q-owned; DUMBO literary scale for 60–90",
+        "Large events often clear the bookstore floor",
+        "Inquire Fall dates via Powerhouse Bookstore contacts"
+      ],
+      "listing_url": "https://powerhousearena.com/hospitality/frequent/",
+      "photo_url": "",
+      "photos": [
+        "images/powerhouse-arena/01.jpg",
+        "images/powerhouse-arena/02.jpg",
+        "images/powerhouse-arena/03.jpg"
+      ],
+      "notes": "Active literary — DUMBO scale fit.",
+      "photo_local": "powerhouse-arena/01.jpg",
+      "ownership": "Bookstore / event space (not B/Q-owned)",
+      "price_range": "Inquire — rental includes 5,000 sq ft Main Floor + 800 sq ft Lounge for 8 hrs + house sound/DJ equipment; furniture not included. Seats up to ~150. Official: no $.",
+      "pricing_model": "venue fee",
+      "reserve_how": "FAQ https://powerhousearena.com/hospitality/frequent/ · Contact https://powerhousearena.com/contact/ · miranda@powerhousebookstores.com / amanda@powerhousebookstores.com · 718-666-3049 · alt daniel@powerhousearena.com / 212-604-9074 x123",
+      "fall_2026_note": "Fits 60–90 seated. Large events often clear bookstore. DUMBO — inquire fall dates now.",
+      "price_notes": "Venue rental inquire — furniture not included"
+    },
+    {
+      "id": "center-brooklyn-history",
+      "section": "art",
+      "name": "Center for Brooklyn History",
+      "neighborhood": "Brooklyn Heights",
+      "badge": "active",
+      "tags": [
+        "literary",
+        "art",
+        "active"
+      ],
+      "capacity": "~100 max; Great Hall + Othmer Library packages for dinner+dance",
+      "outdoor": "Patio historically — confirm",
+      "pricing": "Venue fee + exclusive Purslane packages",
+      "ceremony_party": "Landmark ceremony + reception",
+      "bullets": [
+        "BPL landmark literary venue — Great Hall / Othmer Library",
+        "Space fees commonly $3k–$7.5k (8 hrs) + Whitman Circle membership",
+        "Exclusive caterer Purslane (~$250/pp packages cited)",
+        "Not B/Q-owned; landmark literary fit for soft 60–90",
+        "Fall Saturdays — inquire immediately via BPL rentals"
+      ],
+      "listing_url": "https://www.bklynlibrary.org/rentals",
+      "photo_url": "",
+      "photos": [
+        "images/center-brooklyn-history/01.jpg",
+        "images/center-brooklyn-history/02.jpg",
+        "images/center-brooklyn-history/03.jpg"
+      ],
+      "notes": "Active literary landmark.",
+      "photo_local": "center-brooklyn-history/01.jpg",
+      "ownership": "BPL landmark (not B/Q-owned)",
+      "price_range": "Est. Here Comes The Guide: Great Hall $5,000–$6,500; Othmer Library $3,000–$5,625; both $5,250–$7,500 (8 hrs incl. load-in/out); +$500/hr overtime; packages from ~$250/pp via exclusive Purslane (F&B+staff+rentals); 12% admin; fee includes $1,500 Whitman Circle membership. Cap ~100.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.bklynlibrary.org/rentals · cbh@purslane.com · 718-701-8344 · inquiry form on BPL rentals page",
+      "fall_2026_note": "Landmark literary fit for 60–90. Fall Saturdays — inquire immediately.",
+      "price_notes": "Venue fee + exclusive Purslane packages"
+    },
+    {
+      "id": "housing-works",
+      "section": "art",
+      "name": "Housing Works Bookstore",
+      "neighborhood": "SoHo (Manhattan)",
+      "badge": "active",
+      "tags": [
+        "literary",
+        "art",
+        "active",
+        "queer-mission"
+      ],
+      "capacity": "~114 seated / ~150 cocktail",
+      "outdoor": "No",
+      "pricing": "F&B min via Works Catering",
+      "ceremony_party": "Ceremony + party — literary scale, Manhattan logistics",
+      "bullets": [
+        "SoHo bookstore café — ACT UP–founded queer-mission nonprofit",
+        "NOT queer-owned; proceeds support Housing Works mission",
+        "Invoice mins commonly ~$10k–$17.5k by day; F&B ~$180–300/pp",
+        "Accepting 2025–2027 inquiries (3–5 business day response)",
+        "Literary stretch venue — weigh Manhattan vs Brooklyn anchors"
+      ],
+      "listing_url": "https://housingworks.tfaforms.net/358817",
+      "photo_url": "",
+      "photos": [
+        "images/housing-works/01.png",
+        "images/housing-works/02.jpg",
+        "images/housing-works/03.jpg"
+      ],
+      "notes": "Active literary stretch — Manhattan.",
+      "photo_local": "housing-works/01.png",
+      "ownership": "Queer-mission nonprofit (not queer-owned)",
+      "price_range": "Est. SoHo (Manhattan). Works Catering exclusive invoice mins commonly cited: Mon–Thu ~$10k; Fri/Sun evenings ~$12.5k; Sat / holiday Sun ~$17.5k; F&B often ~$180–300/pp. Knot avg ~$12,400. Proceeds support Housing Works mission.",
+      "pricing_model": "F&B min",
+      "reserve_how": "Form https://housingworks.tfaforms.net/358817 · bookstoreevents@housingworks.org · accepting 2025–2027 inquiries (3–5 business day response)",
+      "fall_2026_note": "Literary scale venue but Manhattan logistics. Fall Saturdays likely at top min — inquire now.",
+      "price_notes": "F&B min via Works Catering"
     },
     {
       "id": "bar-kabawa",
@@ -539,14 +815,14 @@
         "reference",
         "taste"
       ],
-      "capacity": "Too small for 60\u201390 \u2014 taste night / buyout research only",
+      "capacity": "Too small for 60–90 — taste night / buyout research only",
       "outdoor": "None relevant at celebration scale",
-      "pricing": "Full buyout available but wrong scale",
-      "ceremony_party": "Taste anchor only \u2014 not the reception",
+      "pricing": "Full buyout available but wrong scale — taste-night quote only",
+      "ceremony_party": "Taste anchor only — not the reception",
       "bullets": [
-        "Caribbean daiquiri & wine bar \u2014 Paul Carmichael / Momofuku",
+        "Caribbean daiquiri & wine bar — Paul Carmichael / Momofuku",
         "Taste-night reference for the shortlist (with Mango Bay)",
-        "Too small for soft 60\u201390 guest celebration",
+        "Too small for soft 60–90 guest celebration",
         "Use for F&B inspiration / smaller pre-party",
         "hello@barkabawa.com for buyout curiosity only"
       ],
@@ -557,8 +833,13 @@
         "images/bar-kabawa/02.jpg",
         "images/bar-kabawa/03.jpg"
       ],
-      "notes": "Reference only \u2014 taste, not capacity.",
-      "photo_local": "bar-kabawa/01.jpg"
+      "notes": "Reference only — taste, not capacity.",
+      "photo_local": "bar-kabawa/01.jpg",
+      "price_range": "Inquire — full buyouts available but space too small for soft 60–90 (taste/reference only).",
+      "pricing_model": "unknown",
+      "reserve_how": "https://www.momofuku.com/restaurants/barkabawa · hello@barkabawa.com · not the reception venue",
+      "fall_2026_note": "Reference / pre-party taste night only — not the reception.",
+      "price_notes": "Reference only — too small for 60–90. Buyout quote for welcome drinks / taste night if desired."
     },
     {
       "id": "fritz",
@@ -571,14 +852,14 @@
         "outdoor",
         "restaurant"
       ],
-      "capacity": "Full buyout cocktail ~120; garden intimate ~20 \u2014 check 60\u201390 fit",
+      "capacity": "Full buyout cocktail ~120; garden intimate ~20 — check 60–90 fit",
       "outdoor": "Covered patio + open garden",
-      "pricing": "Partial or full buyout",
+      "pricing": "Partial or full buyout — inquire (unpublished)",
       "ceremony_party": "Garden cocktail / intimate dinner",
       "bullets": [
-        "1920s Berlin-inspired cocktail bar \u2014 Fort Greene",
+        "1920s Berlin-inspired cocktail bar — Fort Greene",
         "Garden + patio for outdoor layers",
-        "Honorable mention \u2014 keep on radar",
+        "Honorable mention — keep on radar",
         "Full buyout can stretch toward our count",
         "Sister to Black Forest Brooklyn"
       ],
@@ -587,10 +868,15 @@
       "photos": [
         "images/fritz/01.webp",
         "images/fritz/02.webp",
-        "images/fritz/03.webp"
+        "images/fritz/03.jpg"
       ],
       "notes": "Honorable.",
-      "photo_local": "fritz/01.webp"
+      "photo_local": "fritz/01.webp",
+      "price_range": "Cited Published F&B mins (2hr/3hr): Garden $1,200/$1,500; Covered Patio $1,500/$1,800; Full backyard $2,500/$3,000; Back indoor+patio+garden $4,200/$4,900 (+$700/hr); Full indoor $4,500/$5,000; Whole restaurant $6,500/$7,500 (+$1,000/hr). Mon–Wed −25% (excl. holidays & Nov/Dec). Bev pkgs $40 or $76/pp/2hr; food pkgs $45 or $76/pp.",
+      "pricing_model": "F&B min",
+      "reserve_how": "https://www.fritznyc.com/events · events inquire · near Mango Bay cluster",
+      "fall_2026_note": "Full buyout seated ~85 / cocktail ~115 — fits band. 50% deposit of min. Garden weather-exposed.",
+      "price_notes": "UNPUBLISHED — garden intimate ~20; full buyout cocktail stretch toward our count. Honorable / satellite."
     },
     {
       "id": "miss-ada",
@@ -603,13 +889,13 @@
         "outdoor",
         "restaurant"
       ],
-      "capacity": "Patio buyout ~20\u201335; Thea sister space ~15\u201330 \u2014 below 60\u201390",
+      "capacity": "Patio buyout ~20–35; Thea sister space ~15–30 — below 60–90",
       "outdoor": "Back patio (enclosed in winter)",
-      "pricing": "Patio / Thea private events \u2014 menu-based",
+      "pricing": "Patio / Thea private events — menu-based inquire",
       "ceremony_party": "Rehearsal / welcome dinner scale",
       "bullets": [
-        "Mediterranean Fort Greene favorite \u2014 Chef Tomer Blechman",
-        "Honorable for welcome dinner / rehearsal, not main 60\u201390",
+        "Mediterranean Fort Greene favorite — Chef Tomer Blechman",
+        "Honorable for welcome dinner / rehearsal, not main 60–90",
         "Patio + Thea sister space for smaller gatherings",
         "Neighborhood cluster with Mango Bay / Maison May / Fritz",
         "Keep for weekend-of satellite events"
@@ -617,12 +903,173 @@
       "listing_url": "https://www.missadanyc.com/",
       "photo_url": "",
       "photos": [
-        "images/miss-ada/01.webp",
-        "images/miss-ada/02.webp",
-        "images/miss-ada/03.webp"
+        "images/miss-ada/01.jpg",
+        "images/miss-ada/02.jpg",
+        "images/miss-ada/03.jpg"
       ],
-      "notes": "Honorable \u2014 satellite dinner scale.",
-      "photo_local": "miss-ada/01.webp"
+      "notes": "Honorable — satellite dinner scale.",
+      "photo_local": "miss-ada/01.jpg",
+      "price_range": "Inquire — patio buyouts 20–35 on F&B min by daypart; Thea sister space 15–30 menu/pp (no space fee); full restaurant buyouts 30–70. Official: no $.",
+      "pricing_model": "F&B min / package",
+      "reserve_how": "https://www.missadanyc.com/ · Resy for dining · events inquire for patio/Thea buyout",
+      "fall_2026_note": "Satellite / welcome / rehearsal scale vs main 60–90.",
+      "price_notes": "Below main 60–90 — patio ~20–35. Welcome/rehearsal dinner scale. Resy for regular dining."
+    },
+    {
+      "id": "lizs-book-bar",
+      "section": "honorable",
+      "name": "Liz’s Book Bar",
+      "neighborhood": "Carroll Gardens",
+      "badge": "honorable",
+      "tags": [
+        "literary",
+        "micro",
+        "honorable",
+        "black-owned"
+      ],
+      "capacity": "~40-person salon — micro only",
+      "outdoor": "No",
+      "pricing": "Inquire — no public private-event rates",
+      "ceremony_party": "Welcome drinks / reading satellite",
+      "bullets": [
+        "Black woman–owned bookstore + wine bar — Maura Cheeks",
+        "Book clubs often Tue/Wed evenings",
+        "Micro scale — not main 60–90",
+        "315 Smith St, Carroll Gardens",
+        "Use for welcome drinks / reading night"
+      ],
+      "listing_url": "https://www.lizsbookbar.com/events",
+      "photo_url": "",
+      "photos": [
+        "images/lizs-book-bar/01.jpg",
+        "images/lizs-book-bar/02.jpg",
+        "images/lizs-book-bar/03.jpg"
+      ],
+      "notes": "Honorable micro literary.",
+      "photo_local": "lizs-book-bar/01.jpg",
+      "ownership": "Black woman–owned",
+      "price_range": "Inquire — no public private-event rates. Book clubs often Tue/Wed evenings. ~40-person salon scale (third-party).",
+      "pricing_model": "unknown",
+      "reserve_how": "https://www.lizsbookbar.com/events — inquiry form · info@lizsbookbar.com · 315 Smith St, Carroll Gardens",
+      "fall_2026_note": "Micro — welcome drinks / reading, not main 60–90.",
+      "price_notes": "Inquire — no public private-event rates"
+    },
+    {
+      "id": "adanne",
+      "section": "honorable",
+      "name": "Adanne Bookshop",
+      "neighborhood": "Bed-Stuy",
+      "badge": "honorable",
+      "tags": [
+        "literary",
+        "micro",
+        "honorable",
+        "black-owned"
+      ],
+      "capacity": "~50 max — micro/soft",
+      "outdoor": "Verify outdoor",
+      "pricing": "Inquire (ClassBento lists ~$150/hr unofficial)",
+      "ceremony_party": "Micro ceremony / small party satellite",
+      "bullets": [
+        "Black woman–owned Bed-Stuy bookshop — Darlene Okpo",
+        "Has hosted a bookstore wedding (shop scale)",
+        "Micro / soft only — not main 60–90",
+        "115 Ralph Ave · info@adanne.co · IG @adannebookshop",
+        "Workshops & birthdays typical program"
+      ],
+      "listing_url": "https://adanne.co/",
+      "photo_url": "",
+      "photos": [
+        "images/adanne/01.jpg",
+        "images/adanne/02.jpg",
+        "images/adanne/03.png"
+      ],
+      "notes": "Honorable micro literary.",
+      "photo_local": "adanne/01.jpg",
+      "ownership": "Black woman–owned",
+      "price_range": "Inquire — ClassBento lists ~$150/hr (unofficial third-party). Shop hosts small workshops/birthdays; ~50 max cited on ClassBento.",
+      "pricing_model": "hourly / unknown",
+      "reserve_how": "https://adanne.co/ · info@adanne.co · IG @adannebookshop · 115 Ralph Ave, Brooklyn",
+      "fall_2026_note": "Micro Bed-Stuy literary — satellite only.",
+      "price_notes": "Inquire (ClassBento lists ~$150/hr unofficial)"
+    },
+    {
+      "id": "hive-mind",
+      "section": "honorable",
+      "name": "Hive Mind Books",
+      "neighborhood": "Bushwick",
+      "badge": "honorable",
+      "tags": [
+        "literary",
+        "micro",
+        "honorable",
+        "queer-owned"
+      ],
+      "capacity": "~20 seated / ~30 standing — micro",
+      "outdoor": "No",
+      "pricing": "Space free ($0) for queer/trans literary & community events",
+      "ceremony_party": "Community / satellite only",
+      "bullets": [
+        "Queer-owned Bushwick bookstore — Julie Wernersbach",
+        "Free space for queer/trans literary & community meetups",
+        "Coffee/mocktail bar stays open during events",
+        "Not a 60–90 venue — mission-aligned satellite",
+        "Proposal form on events page"
+      ],
+      "listing_url": "https://hivemindbooks.com/events",
+      "photo_url": "",
+      "photos": [
+        "images/hive-mind/01.jpg",
+        "images/hive-mind/02.jpg",
+        "images/hive-mind/03.jpg"
+      ],
+      "notes": "Honorable micro — free mission space.",
+      "photo_local": "hive-mind/01.jpg",
+      "ownership": "Queer-owned",
+      "price_range": "Cited Space free ($0) for queer/trans literary & community events / meetups. Cap ~20 seated / 30 standing; coffee/mocktail bar stays open.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://hivemindbooks.com/events — proposal form · events@hivemindbooks.com · julie@hivemindbooks.com (offsite bookselling) · 219 Irving Ave, Bushwick",
+      "fall_2026_note": "Not a 60–90 venue — community/satellite only. Mission-aligned free space.",
+      "price_notes": "Space free ($0) for queer/trans literary & community events"
+    },
+    {
+      "id": "cafe-con-libros",
+      "section": "honorable",
+      "name": "Café con Libros",
+      "neighborhood": "Crown Heights",
+      "badge": "honorable",
+      "tags": [
+        "literary",
+        "micro",
+        "honorable",
+        "black-owned"
+      ],
+      "capacity": "~15–20 seated / max 20 for 2-hr rental — tiny",
+      "outdoor": "No",
+      "pricing": "Published $200 or $10/person / 2 hours",
+      "ceremony_party": "Welcome drinks / book club only",
+      "bullets": [
+        "Black woman–owned feminist bookstore — Kalima DeSuze",
+        "Published community rental: $200 or $10/pp for max 20 / 2 hrs",
+        "Wrong scale for soft 60–90 main celebration",
+        "724 Prospect Pl, Crown Heights",
+        "events@cafeconlibrosbk.com"
+      ],
+      "listing_url": "https://www.cafeconlibrosbk.com/event-partnership-agreement",
+      "photo_url": "",
+      "photos": [
+        "images/cafe-con-libros/01.jpg",
+        "images/cafe-con-libros/02.jpg",
+        "images/cafe-con-libros/03.jpg"
+      ],
+      "notes": "Honorable micro literary.",
+      "photo_local": "cafe-con-libros/01.jpg",
+      "ownership": "Black woman–owned",
+      "price_range": "Cited Published: $200 or $10/person for max 20 people / 2 hours (book-club / community rental). Seats ~15–20.",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.cafeconlibrosbk.com/event-partnership-agreement · events@cafeconlibrosbk.com · https://www.cafeconlibrosbk.com/events · 724 Prospect Pl, Crown Heights",
+      "fall_2026_note": "Micro — satellite / book club only, not main celebration.",
+      "price_notes": "Published $200 or $10/person / 2 hours"
     }
   ]
 }
