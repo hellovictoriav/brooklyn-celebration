@@ -34,6 +34,12 @@
         <button class="chip" data-filter="restaurant">Restaurants</button>
         <button class="chip" data-filter="art">Art / cultural</button>
         <button class="chip" data-filter="literary">Literary</button>
+        <button class="chip" data-filter="bookstore">Bookstore</button>
+        <button class="chip" data-filter="library">Library</button>
+        <button class="chip" data-filter="black-owned">Black-owned</button>
+        <button class="chip" data-filter="queer-owned">Queer-owned</button>
+        <button class="chip" data-filter="queer-mission">Queer-mission</button>
+        <button class="chip" data-filter="micro">Micro</button>
         <button class="chip" data-filter="outdoor">Outdoor / terrace</button>
         <button class="chip" data-filter="inquire">Inquire</button>
         <button class="chip" data-filter="reference">Reference</button>
@@ -131,6 +137,7 @@
       const tags = item.tags || [];
       if (tags.includes("rooftop")) return "ph-roof";
       if (tags.includes("art")) return "ph-art";
+      if (tags.includes("literary") || tags.includes("bookstore") || tags.includes("library")) return "ph-lit";
       return ["", "ph-2", "ph-3"][i % 3];
     }
     function hasTag(item, t) {
@@ -217,7 +224,13 @@
       if (filter === "rooftop") return hasTag(item, "rooftop");
       if (filter === "restaurant") return hasTag(item, "restaurant") && !isOther(item);
       if (filter === "art") return hasTag(item, "art") && !hasTag(item, "literary") && !isOther(item);
-      if (filter === "literary") return hasTag(item, "literary");
+      if (filter === "literary") return hasTag(item, "literary") || item.section === "literary";
+      if (filter === "bookstore") return hasTag(item, "bookstore");
+      if (filter === "library") return hasTag(item, "library");
+      if (filter === "black-owned") return hasTag(item, "black-owned");
+      if (filter === "queer-owned") return hasTag(item, "queer-owned");
+      if (filter === "queer-mission") return hasTag(item, "queer-mission");
+      if (filter === "micro") return hasTag(item, "micro");
       if (filter === "outdoor") return hasTag(item, "outdoor") || hasTag(item, "terrace") || hasTag(item, "rooftop");
       if (filter === "inquire") return badge === "inquire";
       if (filter === "reference") return badge === "reference";
@@ -251,9 +264,10 @@
       const hood = esc(item.neighborhood || "Brooklyn");
       const url = safeUrl(item.listing_url);
       const bullets = (item.bullets || []).map((b) => "<li>" + esc(b) + "</li>").join("");
-      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant","literary","micro","black-owned","queer-owned","queer-mission"].includes(t)).map((t) =>
+      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant","literary","bookstore","library","micro","black-owned","queer-owned","queer-mission"].includes(t)).map((t) =>
         '<span class="tag ' + esc(t) + '">' + esc(t.replace(/-/g, " ")) + "</span>"
       ).join("");
+      const ownershipHtml = item.ownership ? '<div class="ownership">' + esc(item.ownership) + "</div>" : "";
       const photoHtml = gallery.length
         ? gallery.map((srcPath, pi) => {
             const alt = name + (gallery.length > 1 ? (" photo " + (pi + 1)) : "");
@@ -278,8 +292,9 @@
             '<span class="photo-chip">' + hood + "</span>" +
           "</div>" +
           '<div class="card-body">' +
-            '<div class="meta">' + hood + (item.section === "rooftop" ? " · rooftop" : "") + "</div>" +
+            '<div class="meta">' + hood + (item.section === "rooftop" ? " · rooftop" : "") + (item.section === "literary" ? " · literary" : "") + (hasTag(item, "micro") ? " · micro" : "") + "</div>" +
             '<h2 class="name">' + name + "</h2>" +
+            ownershipHtml +
             (tagHtml ? '<div class="tags">' + tagHtml + "</div>" : "") +
             (bullets ? '<ul class="bullets">' + bullets + "</ul>" : "") +
             '<div class="facts">' +
@@ -287,6 +302,7 @@
               "<div>Outdoor · <strong>" + esc(item.outdoor || "—") + "</strong></div>" +
               "<div>Pricing lean · <strong>" + esc(item.pricing_model || item.pricing || "—") + "</strong></div>" +
               "<div class=\"fact-price\">Price · <strong>" + esc(item.price_range || item.pricing || "—") + "</strong></div>" +
+              (item.price_notes ? "<div class=\"fact-price-notes\">Price notes · <strong>" + esc(item.price_notes) + "</strong></div>" : "") +
               "<div class=\"fact-reserve\">Reserve · <strong>" + esc(item.reserve_how || item.listing_url || "—") + "</strong></div>" +
               (item.fall_2026_note ? "<div class=\"fact-fall\">Fall ’26 · <strong>" + esc(item.fall_2026_note) + "</strong></div>" : "") +
               "<div>Ceremony↔party · <strong>" + esc(item.ceremony_party || "—") + "</strong></div>" +
@@ -354,8 +370,15 @@
         document.getElementById("refDetails").open = true;
       } else if (filter === "rooftop") {
         fill(grids.rooftop, roofItems);
-      } else if (filter === "literary") {
-        fill(grids.literary, shown.map((item, i) => ({ item, i })));
+      } else if (["literary","bookstore","library","black-owned","queer-owned","queer-mission"].includes(filter)) {
+        const litM = shown.filter((x) => !isOther(x));
+        const othM = shown.filter((x) => isOther(x));
+        fill(grids.literary, litM.map((item, i) => ({ item, i })));
+        fill(grids.other, othM.map((item, i) => ({ item, i })));
+        if (othM.length) document.getElementById("refDetails").open = true;
+      } else if (filter === "micro") {
+        fill(grids.other, shown.map((item, i) => ({ item, i })));
+        document.getElementById("refDetails").open = true;
       } else {
         // Build section lists carefully
         const roofOnly = allListings.filter((x) => passesFilter(x) && (x.section === "rooftop" || (filter === "all" && hasTag(x, "rooftop"))));
