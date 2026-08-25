@@ -8,7 +8,7 @@
     "Resident chef concept"
   ],
   "scorecard_url": "https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit",
-  "market_note": "Active Brooklyn shortlist for Victoria & Jackie, plus an honest Outside NYC / ~45-min ring (Jersey City, Newark, South Orange, Montclair, Nyack, Yonkers). Rooftops for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease; literary bookstores/libraries as a lane (incl. Black/queer-owned priority inquire + micro honorable). Travel times are from Brooklyn, door-to-door ranges — not marketing mins. Price bands are best-effort (estimate vs confirmed) — Scorecard Sheet is shared collab with Jackie.",
+  "market_note": "Active Brooklyn shortlist for Victoria & Jackie, plus an honest Outside NYC / ~45-min ring (Jersey City, Newark, South Orange, Montclair, Nyack, Yonkers) that stays intact, and a separate Upstate NY / Hudson Valley lane (Beacon, Verplanck, New Windsor, Kingston, Hudson, Catskill, Saugerties). Hudson Valley travel is not the 45-min ring: Metro-North Beacon is often ~2–2.75h door-to-door from Brooklyn; Hudson Amtrak is ~2h ride + subway to Penn (~2.5–3.5h door-to-door); KinoSaito is the closest car hop (~55–75). Dia Beacon is not listed — they refuse personal events. Rooftops for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease; literary bookstores/libraries as a lane (incl. Black/queer-owned priority inquire + micro honorable). Travel times are from Brooklyn, door-to-door ranges — not marketing mins. Price bands are best-effort (estimate vs confirmed) — Scorecard Sheet is shared collab with Jackie.",
   "listings": [
     {
       "id": "celestine",
@@ -1118,6 +1118,397 @@
       "price_notes": "UNPUBLISHED. Seated capacity commonly ~49; patio ~900 sq ft warmer months. Confirm whether cocktail 60–75 is realistic. Black-owned verified — not tagged queer-owned."
     },
     {
+      "id": "hudson-hall",
+      "section": "upstate",
+      "name": "Hudson Hall",
+      "neighborhood": "Hudson NY",
+      "travel": "Amtrak Penn→Hudson ~2h + walk (~10–15 min). Door-to-door from BK ~2.5–3.5h (subway to Penn + train + walk). Car ~2–3h.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "active"
+      ],
+      "capacity": "First floor ~60–90 seated (official first-floor dinner cap 100; Lunde Gallery sit-down ~80 / cocktail ~120). Performance Hall is 100–250 dinner — oversized unless count jumps.",
+      "outdoor": "Indoor historic halls (Warren St). No dedicated lawn — walkable Hudson weekend.",
+      "pricing": "Cited first floor / Lunde+R&R weekend from $4,200; weekday from $2,800",
+      "ceremony_party": "First-floor gallery ceremony + dinner; skip the 350-seat hall unless we want it",
+      "bullets": [
+        "1855 Hudson Opera House — NY State's oldest surviving theater, restored 2017; first-floor galleries are the 60–90 story",
+        "Cited: first floor (Center Hall + Council + Workshop) weekend from $4,200 / weekday $2,800; Lunde Gallery + R&R combo same weekend start",
+        "Honest travel: Amtrak ~2h from Penn + walk — not a day-trip hop from Bed-Stuy. Door-to-door from Brooklyn ~2.5–3.5h",
+        "Full-building 2.5-day wedding package starts $15,600 — more than we need if first floor holds",
+        "events@hudsonhall.org · inquiry https://hudsonhall.org/space/inquiry/"
+      ],
+      "listing_url": "https://hudsonhall.org/space/inquiry/",
+      "photo_url": "",
+      "photos": [
+        "images/hudson-hall/01.jpg",
+        "images/hudson-hall/02.jpg",
+        "images/hudson-hall/03.jpg"
+      ],
+      "notes": "Active upstate keeper. First floor 60–90. Weekend from $4200.",
+      "photo_local": "hudson-hall/01.jpg",
+      "price_range": "Cited first floor weekend from $4,200 / weekday $2,800",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://hudsonhall.org/space/inquiry/ · events@hudsonhall.org · rates https://hudsonhall.org/space/rates/ · 327 Warren St.",
+      "fall_2026_note": "Fall weekends — inquire first-floor (not Performance Hall) + Amtrak timing for guests.",
+      "price_notes": "CITED official rates: First Floor weekday from $2,800 / weekend from $4,200 (100 seated dinner). Lunde Gallery + R&R Lounge combo same weekend start. Performance Hall weekend from $6,500. Entire building weekend from $9,500; 2.5-day wedding package from $15,600. Overtime $250/hr."
+    },
+    {
+      "id": "thomas-cole",
+      "section": "upstate",
+      "name": "Thomas Cole National Historic Site",
+      "neighborhood": "Catskill NY",
+      "travel": "Hudson Amtrak (~2h) + taxi ~10–15 min to Catskill. Door-to-door from BK ~2.75–3.75h. Car ~2–2.75h.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Indoor Cole Center ~80; Storehouse ~80; Main Lawn seated/tent ~125 (untented outdoor up to 300)",
+      "outdoor": "Main Lawn + bluestone Forecourt (sunset / Catskill views); lawn is seasonal",
+      "pricing": "Inquire — unpublished site fee (Eventective third-party $5–7k unverified)",
+      "ceremony_party": "Lawn or Forecourt ceremony → Cole Center dinner (~80 indoor)",
+      "bullets": [
+        "Hudson River School birthplace — Cole Center (AD100 Stephen Shadley) indoor ~80 is the 60–90 fit",
+        "Lawn + Forecourt for ceremony/cocktails; indoor rain plan is the Cole Center, not a ballroom",
+        "Hudson Amtrak + short taxi — same train as Hudson Hall, then another hop. Do not sell as a walk",
+        "events@thomascole.org · (518) 943-7465 ext. 107 · Jesse",
+        "Do not claim Dia Beacon as a paired venue — they refuse personal events"
+      ],
+      "listing_url": "https://thomascole.org/rentals/",
+      "photo_url": "",
+      "photos": [
+        "images/thomas-cole/01.jpg",
+        "images/thomas-cole/02.jpg",
+        "images/thomas-cole/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Indoor ~80.",
+      "photo_local": "thomas-cole/01.jpg",
+      "price_range": "Inquire (unpublished; third-party $5–7k unverified)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://thomascole.org/rentals/ · events@thomascole.org · (518) 943-7465 ext. 107 · 218 Spring St, Catskill.",
+      "fall_2026_note": "Fall lawn is pretty and weather-true — hold Cole Center indoor as the 80-seat plan.",
+      "price_notes": "UNPUBLISHED official. Eventective lists $5,000–$7,000/wedding (third-party, unverified). Cole Center indoor ~80; lawn tent ~125. Confirm 2026 package with Jesse."
+    },
+    {
+      "id": "howland",
+      "section": "upstate",
+      "name": "Howland Cultural Center",
+      "neighborhood": "Beacon NY",
+      "travel": "Metro-North Hudson Line to Beacon + ~15–20 min walk to 477 Main. Door-to-door from BK ~2–2.75h (subway to GCT + train + walk). Car ~1.5–2.25h.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "literary",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "~75–85 seated at tables / ~100 standing or dance / 125 concert (incl. balcony)",
+      "outdoor": "Small courtyard/garden; tiny tents possible — not a lawn wedding",
+      "pricing": "Inquire — unpublished (volunteer-run nonprofit)",
+      "ceremony_party": "Gallery ceremony + dinner under one roof (Northcutt Hall)",
+      "bullets": [
+        "1872 Richard Morris Hunt building — former Howland Circulating Library; Beacon LitFest home — art + literary",
+        "Right-sized: ~75–85 seated / ~100 standing. No working kitchen; outside caterers OK",
+        "Access is stairs + portable ramp — flag accessibility honestly",
+        "Metro-North + walk is real, but door-to-door from Brooklyn is still ~2–2.75h — not a 45-min hop",
+        "information@howlandculturalcenter.org · 845-831-4988"
+      ],
+      "listing_url": "https://www.howlandculturalcenter.org/rent-the-howland.html",
+      "photo_url": "",
+      "photos": [
+        "images/howland/01.jpg",
+        "images/howland/02.jpg",
+        "images/howland/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Literary + art. 75–85 seated.",
+      "photo_local": "howland/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.howlandculturalcenter.org/rent-the-howland.html · information@howlandculturalcenter.org · 845-831-4988 · 477 Main St, Beacon.",
+      "fall_2026_note": "Active exhibition/concert calendar — ask date windows early; volunteer org, email is fastest.",
+      "price_notes": "UNPUBLISHED. Volunteer-run; no public wedding rate. Capacity commonly 75–85 seated / 100 standing / 125 concert. No kitchen. Steinway on site."
+    },
+    {
+      "id": "kinosaito",
+      "section": "upstate",
+      "name": "KinoSaito",
+      "neighborhood": "Verplanck NY",
+      "travel": "Closest keeper — car ~55–75 min from BK (deeper BK can stretch toward 90). Metro-North Peekskill (~1h from GCT) + taxi ~10–15 min (2½ miles).",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Up to ~130 campus-wide; theater ~80 — ask a 60–90 footprint (galleries + performance + garden)",
+      "outdoor": "Private garden for tented festivities; indoor galleries + wood-beamed performance space as rain plan",
+      "pricing": "Inquire — holly@kinosaito.org (unpublished)",
+      "ceremony_party": "Gallery ceremony / cocktail → performance-space dinner or tented garden",
+      "bullets": [
+        "Closest Hudson Valley keeper: former St. Patrick’s school, Kikuo Saito / Mikiko Ino nonprofit art center",
+        "Galleries + exposed-beam performance room + garden; ADA; on-site parking; choose your own caterer",
+        "Honest closest: car ~55–75 from Brooklyn — still not the JC PATH ring",
+        "Peekskill Metro-North + taxi is possible; car is the cleaner guest plan",
+        "holly@kinosaito.org · 914-293-7468 · 115 7th St"
+      ],
+      "listing_url": "https://www.kinosaito.org/venue-rentals",
+      "photo_url": "",
+      "photos": [
+        "images/kinosaito/01.jpg",
+        "images/kinosaito/02.jpg",
+        "images/kinosaito/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Closest ~55–75 car.",
+      "photo_local": "kinosaito/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.kinosaito.org/venue-rentals · holly@kinosaito.org · 914-293-7468 · 115 7th St, Verplanck.",
+      "fall_2026_note": "Ask garden vs indoor performance room for Fall 75 + tent/rain.",
+      "price_notes": "UNPUBLISHED. Official cap up to 130; theater/performance ~80. Four-bedroom house + artist studios as get-ready. Confirm 2026 site fee with Holly Hobart."
+    },
+    {
+      "id": "unicorn-kingston",
+      "section": "upstate",
+      "name": "Unicorn Bar",
+      "neighborhood": "Kingston NY",
+      "travel": "Car ~2–2.75h from BK. Amtrak Rhinecliff ~1h40–2h + taxi ~15–25 min. Door-to-door transit ~2.5–3.5h.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "restaurant",
+        "queer-owned",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Ballroom dinner ~75 / full buyout ~200 (bar + event space + patio)",
+      "outdoor": "Backyard patio (picnic tables) — seasonal; indoor ballroom rain plan",
+      "pricing": "Cited: weddings base ~$3–6k; ballroom from $250/hr + bar guarantee",
+      "ceremony_party": "Ballroom dinner for 75 or full-venue party buyout",
+      "bullets": [
+        "Queer-owned verified — Francesca Hoffman; only dedicated LGBTQ+ nightlife between Albany and NYC",
+        "Dinner 75 in the ballroom / buyout 200 — right-sized for soft 60–90 without a museum membership",
+        "Cited wedding base $3–6k depending on scope; ballroom from $250/hr + bar guarantee",
+        "Kingston is a destination: car ~2–2.75h or Rhinecliff Amtrak + taxi — not Metro-North-easy Beacon",
+        "https://unicornkingston.com/weddings-rentals/"
+      ],
+      "listing_url": "https://unicornkingston.com/weddings-rentals/",
+      "photo_url": "",
+      "photos": [
+        "images/unicorn-kingston/01.jpg",
+        "images/unicorn-kingston/02.jpg",
+        "images/unicorn-kingston/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Queer-owned verified (Francesca Hoffman).",
+      "photo_local": "unicorn-kingston/01.jpg",
+      "ownership": "Queer-owned (Francesca Hoffman)",
+      "price_range": "Cited weddings ~$3–6k base / ballroom from $250/hr + bar min",
+      "pricing_model": "venue fee / bar guarantee",
+      "reserve_how": "https://unicornkingston.com/weddings-rentals/ · contact form on page · 448 Foxhall Ave, Midtown Kingston.",
+      "fall_2026_note": "Ask ballroom-75 vs full buyout + patio weather for Fall.",
+      "price_notes": "CITED official: Ballroom from $250/hr + bar guarantee; Lounge from $100/hr + bar guarantee; weddings base rental $3k–$6k by scope. Buyouts on request. Dinner 75 / buyout 200."
+    },
+    {
+      "id": "opus-40",
+      "section": "upstate",
+      "name": "Opus 40",
+      "neighborhood": "Saugerties NY",
+      "travel": "Car ~2–2.75h from BK. Amtrak Hudson + taxi ~25–40 min to Fite Rd. Not a walk-from-train plan.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Main meadow tented dinners up to ~300–400; Event Court ~200 — right-size a corner for 60–90",
+      "outdoor": "Sculpture meadow + Event Court; gallery/workshop indoor sliver — tent is the rain plan",
+      "pricing": "Inquire — unpublished (old blog rates stale; do not cite $750–$6.5k as current)",
+      "ceremony_party": "Meadow or Event Court ceremony → tented dinner; no chairs on the sculpture itself",
+      "bullets": [
+        "Harvey Fite earthwork — 6.5-acre bluestone sculpture, meadows, Catskill backdrop",
+        "Tented meadow is the party; sculpture is for procession/photos, not seating",
+        "Honest travel: Saugerties car ~2–2.75h. Hudson train + long taxi is a stretch for 75 guests",
+        "weddings@opus40.org · planner Gina Maloney often in the mix",
+        "Seasonal campus (typically Apr–Nov) — Fall is the look, and the weather risk"
+      ],
+      "listing_url": "https://opus40.org/rentals/weddings/",
+      "photo_url": "",
+      "photos": [
+        "images/opus-40/01.jpg",
+        "images/opus-40/02.jpg",
+        "images/opus-40/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Sculpture meadow.",
+      "photo_local": "opus-40/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://opus40.org/rentals/weddings/ · weddings@opus40.org · 50 Fite Rd, Saugerties.",
+      "fall_2026_note": "Fall meadow is the picture — book tent + restrooms + shuttle; no events on the sculpture.",
+      "price_notes": "UNPUBLISHED current rates. Outside vendors for tables/chairs/tent. Meadow up to ~300–400; Event Court ~200 in a 60×70 tent. Confirm 2026 site fee — do not use stale blog numbers."
+    },
+    {
+      "id": "tempo-kingston",
+      "section": "upstate",
+      "name": "TEMPO Performing Arts Center",
+      "neighborhood": "Kingston NY",
+      "travel": "Car ~2–2.75h from BK. Amtrak Rhinecliff + taxi to Rondout (~15–25 min). Not a walk from the train.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "active"
+      ],
+      "capacity": "Concert Hall 100 dinner / 275 theater or standing; Lounge 90",
+      "outdoor": "Indoor Gothic sanctuary (Tiffany glass). Cornell Park across the street is not the rental.",
+      "pricing": "Inquire — unpublished (contact form; reply in ~2 business days)",
+      "ceremony_party": "Sanctuary ceremony + dinner under 35-ft ceilings (100 seated)",
+      "bullets": [
+        "Former Trinity Methodist sanctuary — Gothic hall, Tiffany lancets, 1907 pipe organ, sprung floor",
+        "100 dinner is the honest 60–90 fit; Lounge downstairs is 90 if we want a second room",
+        "Commercial kitchen downstairs; two dressing rooms; rates unpublished",
+        "Rondout Kingston — same destination travel as Unicorn, different energy (sanctuary vs queer bar)",
+        "info@tempokingston.org · (845) 824-8976 · 29 Wurts St"
+      ],
+      "listing_url": "https://tempokingston.org/rentals/",
+      "photo_url": "",
+      "photos": [
+        "images/tempo-kingston/01.jpg",
+        "images/tempo-kingston/02.jpg",
+        "images/tempo-kingston/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Gothic sanctuary, 100 dinner.",
+      "photo_local": "tempo-kingston/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://tempokingston.org/rentals/ · contact form (reply ~2 business days) · info@tempokingston.org · (845) 824-8976 · 29 Wurts St.",
+      "fall_2026_note": "Ask Concert Hall dinner-100 + kitchen; Fall Saturdays may collide with their season.",
+      "price_notes": "UNPUBLISHED. Concert Hall 100 dinner / 275 theater; Lounge 90. Kitchen + dressing rooms included in the rental ask. Confirm 2026 rate."
+    },
+    {
+      "id": "storm-king",
+      "section": "upstate",
+      "name": "Storm King Art Center",
+      "neighborhood": "New Windsor NY",
+      "travel": "Car ~1.5–2.25h from BK. Metro-North Beacon + taxi ~20–30 min. Door-to-door often ~2h — not the 45-min ring.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Museum Hill ceremony/cocktails/reception for 90 (larger Hill 90–200; South Fields is bigger than we need)",
+      "outdoor": "Entirely outdoor sculpture landscape — tent is required; Museum Building conference room is support, not the party",
+      "pricing": "Cited 2026/27: Museum Hill 90 = $10k membership + $15k site ($25k total) before tent/F&B/planner; peak Sat extra",
+      "ceremony_party": "Museum Hill vows + tented dinner in the sculptures",
+      "bullets": [
+        "500-acre outdoor museum — Calder, Maya Lin, di Suvero — Museum Hill is the 90-guest package",
+        "Cited: $10k membership + $15k site = $25k for Museum Hill 90; peak Saturday (Sep through 2nd weekend Nov) adds more",
+        "Not including tent, catering (often exclusive/required planner), lighting, decor — all-in will run well past the site fee",
+        "Honest travel: ~1.5–2.25h car or Beacon train + taxi. Beautiful, and a production",
+        "privateevents@stormkingartcenter.org"
+      ],
+      "listing_url": "https://stormking.org/",
+      "photo_url": "",
+      "photos": [
+        "images/storm-king/01.jpg",
+        "images/storm-king/02.jpg",
+        "images/storm-king/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Museum Hill 90. $10k + $15k.",
+      "photo_local": "storm-king/01.jpg",
+      "price_range": "Cited Museum Hill 90: $10k membership + $15k site ($25k)",
+      "pricing_model": "membership + site fee",
+      "reserve_how": "privateevents@stormkingartcenter.org · 1 Museum Rd, New Windsor. Membership is required to host.",
+      "fall_2026_note": "Fall Saturdays are peak-fee (Sep–2nd weekend Nov). One wedding every two weeks — inquire now.",
+      "price_notes": "CITED 2026/27 Storm King weddings deck (via PartySlate): Ceremony+cocktails+reception on Museum Hill for 90 = $10,000 membership + $15,000 venue = $25,000. Larger Hill 90–200 = $10k + $20k ($30k). Peak Saturday fee extra ($1.5k–$10k). Does NOT include tent, catering, planner, lighting, decor."
+    },
+    {
+      "id": "basilica-hudson",
+      "section": "upstate",
+      "name": "Basilica Hudson",
+      "neighborhood": "Hudson NY",
+      "travel": "Amtrak Hudson + short walk (near the tracks). Door-to-door from BK ~2.5–3.5h. Same Hudson train story as Hudson Hall.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Campus 300+ seated / Main Hall up to ~300; North Hall ceremony often ~80–120 — oversized unless we take a smaller footprint",
+      "outdoor": "South lawn + riverfront industrial yard; indoor halls are the rain plan (Main Hall is not fully AC)",
+      "pricing": "Cited from ~$18.5k site (The Knot); midweek/select 2026 dates discounted",
+      "ceremony_party": "North Hall ceremony (~80–120) → Main Hall dinner — or ask a 75-scale footprint",
+      "bullets": [
+        "Industrial riverfront warehouse — arts campus, not a loft-for-75 by default",
+        "Cited site from ~$18.5k; exclusive planner/caterer/rentals in the model — all-in is the real number",
+        "Amtrak is next door, which is the honest guest story (still ~2.5–3.5h from Brooklyn)",
+        "Oversized for 60–90 unless they let us live in North Hall / a corner — ask that first",
+        "coordinator@basilicarentals.com"
+      ],
+      "listing_url": "https://basilicarentals.com/home/weddings/",
+      "photo_url": "",
+      "photos": [
+        "images/basilica-hudson/01.jpg",
+        "images/basilica-hudson/02.jpg",
+        "images/basilica-hudson/03.jpg"
+      ],
+      "notes": "Active upstate keeper. From ~$18.5k. Oversized — ask 75-scale.",
+      "photo_local": "basilica-hudson/01.jpg",
+      "price_range": "Cited from ~$18.5k site (confirm 2026 brochure)",
+      "pricing_model": "venue fee + required planner",
+      "reserve_how": "https://basilicarentals.com/home/weddings/ · coordinator@basilicarentals.com · 110 S Front St, Hudson.",
+      "fall_2026_note": "Ask North Hall + a 75 footprint, not the 300-seat Main Hall default. Fall Saturdays — brochure.",
+      "price_notes": "CITED The Knot starting ~$18,500 site. Official: no public $ on the page (inquiry/brochure). Event planner required. Furniture/lighting in site fee. Midweek/select 2026 dates discounted. All-in (F&B, required vendors) will exceed the site fee."
+    },
+    {
+      "id": "the-yard-beacon",
+      "section": "upstate",
+      "name": "The Yard",
+      "neighborhood": "Beacon NY",
+      "travel": "Metro-North Beacon + short local (~5–15 min to Hanna Lane). Door-to-door from BK ~2–2.5h. Car ~1.5–2.25h.",
+      "badge": "active",
+      "tags": [
+        "upstate-ny",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Third-party ~150; official page emphasizes custom indoor/outdoor layouts — confirm seated 60–90",
+      "outdoor": "Expansive yard + tents; two-story ADA indoor (restrooms each floor; 2nd-fl stage) as rain plan",
+      "pricing": "Inquire — unpublished (wedding form; 1–2 week reply on general inquiries)",
+      "ceremony_party": "Yard ceremony → tent or indoor dinner/dance",
+      "bullets": [
+        "Beacon yard + two-story ADA indoor — community/arts energy, handmade oak tables, tents, lighting",
+        "Metro-North Beacon is the guest plan; still ~2–2.5h door-to-door from Brooklyn",
+        "Capacity not published on the official wedding page — third parties cite ~150; tour for 75 seated",
+        "Do not pair with Dia Beacon as a venue — Dia refuses personal events",
+        "https://www.theyardbeacon.com/weddings · 4 Hanna Lane"
+      ],
+      "listing_url": "https://www.theyardbeacon.com/",
+      "photo_url": "",
+      "photos": [
+        "images/the-yard-beacon/01.jpg",
+        "images/the-yard-beacon/02.jpg",
+        "images/the-yard-beacon/03.jpg"
+      ],
+      "notes": "Active upstate keeper. Beacon yard. Confirm capacity.",
+      "photo_local": "the-yard-beacon/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.theyardbeacon.com/weddings · wedding inquiry form · 4 Hanna Lane, Beacon.",
+      "fall_2026_note": "Ask tent + indoor rain plan for Fall; capacity due diligence for seated 75.",
+      "price_notes": "UNPUBLISHED. Unique Venues lists max ~150 (third-party). Official: customizable indoor/outdoor, tents, oak tables, lighting. Confirm 2026 site fee and seated count."
+    },
+    {
       "id": "bar-kabawa",
       "section": "reference",
       "name": "Bar Kabawa",
@@ -1425,6 +1816,46 @@
       "reserve_how": "https://abakebooks.com · https://abakebooks.com/pages/the-space · IG @abake.cafe · 2 Webster Ave, Jersey City.",
       "fall_2026_note": "MICRO — welcome coffee / reading night only.",
       "price_notes": "UNPUBLISHED — cafe/workshop scale. Too small for 75. Black queer woman–owned verified on site ('A Black Queer woman-owned holistic brand')."
+    },
+    {
+      "id": "spotty-dog",
+      "section": "honorable",
+      "name": "Spotty Dog Books & Ale",
+      "neighborhood": "Hudson NY",
+      "travel": "Same Hudson Amtrak ~2h + walk to Warren St. Door-to-door from BK ~2.5–3.5h.",
+      "badge": "honorable",
+      "tags": [
+        "upstate-ny",
+        "literary",
+        "bookstore",
+        "micro",
+        "honorable"
+      ],
+      "capacity": "~45 seats + some standing — micro only (music-venue listings ~49)",
+      "outdoor": "Indoor former firehouse — no event yard",
+      "pricing": "Inquire — unpublished private-event rate",
+      "ceremony_party": "Welcome drinks / reading satellite — not the reception",
+      "bullets": [
+        "Hudson firehouse bookstore + ale bar — Warren St walk from Amtrak",
+        "Micro: ~45 seats. Keep as Hudson-weekend satellite, not main 60–90",
+        "General events SpottyDogBooks@aol.com · 518-671-6006 · 440 Warren St",
+        "Literary honorable only — same travel cost as Hudson Hall without the capacity",
+        "Do not treat as a buyout dinner for 75"
+      ],
+      "listing_url": "https://www.thespottydog.com/",
+      "photo_url": "",
+      "photos": [
+        "images/spotty-dog/01.jpg",
+        "images/spotty-dog/02.jpg",
+        "images/spotty-dog/03.jpg"
+      ],
+      "notes": "Honorable micro literary. ~45 seats.",
+      "photo_local": "spotty-dog/01.jpg",
+      "price_range": "Inquire (micro / satellite)",
+      "pricing_model": "unknown",
+      "reserve_how": "https://www.thespottydog.com/contact/ · SpottyDogBooks@aol.com · 518-671-6006 · 440 Warren St, Hudson.",
+      "fall_2026_note": "MICRO — welcome drinks / reading if we are already in Hudson.",
+      "price_notes": "UNPUBLISHED. Press kit: seating for 45 + standing. Indie on the Move cap 49. Micro honorable only."
     }
   ]
 }
