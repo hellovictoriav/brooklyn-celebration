@@ -146,6 +146,10 @@ h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
   background: var(--green);
   border-color: var(--green);
 }
+.chip.outside-chip.active {
+  background: #3d5a80;
+  border-color: #3d5a80;
+}
 .market-note {
   color: var(--muted);
   font-size: 13px;
@@ -309,6 +313,7 @@ h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
 .tag.terrace, .tag.outdoor { background: var(--amber-soft); color: var(--amber); }
 .tag.art { background: #efe8f0; color: #6b4a6e; }
 .tag.literary { background: #e8eef6; color: #3d5a80; }
+.tag.outside-nyc { background: #e4ece8; color: #2f5a4a; }
 .tag.micro { background: #ececec; color: #555; }
 .tag.black-owned, .tag.queer-owned, .tag.queer-mission { background: #f3e4e7; color: #8b3d4d; }
 .facts {
@@ -320,7 +325,7 @@ h1 em { font-style: italic; font-weight: 500; color: var(--accent); }
   display: grid; gap: 5px;
 }
 .facts strong { color: var(--ink); font-weight: 600; }
-.facts .fact-price, .facts .fact-reserve, .facts .fact-fall {
+.facts .fact-price, .facts .fact-reserve, .facts .fact-fall, .facts .fact-travel {
   white-space: pre-wrap;
   word-break: break-word;
 }

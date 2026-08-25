@@ -8,3 +8,5 @@ Victoria & Jackie — Fall 2026 Brooklyn venues microsite (Pearl Spain aesthetic
 - Optional sheet sync: `apps-script/` → paste endpoint in `votes-config.json`
 
 Rooftop filter includes Sunday in Brooklyn, 1 Hotel Harriet’s, Art Cake roof deck, MyMoon, Dobbin St, Casa Caeli, Brooklyn Grange Sunset Park, elNico.
+
+Outside NYC / 45-min ring: Art House Productions, Montclair Art Museum, Hopper House + 90 North, Newark Museum of Art, SOPAC Loft, Mana Contemporary, Hudson River Museum, Akwaaba Gallery; micro honorable Àbákẹ́ Books & Cafe.

@@ -22,6 +22,7 @@
       <div class="cta-row">
         <a class="sheet-cta" id="sheetLink" href="https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit" target="_blank" rel="noopener">Open Scorecard Sheet →</a>
         <a class="sheet-cta secondary" href="#rooftops">Jump to rooftops</a>
+        <a class="sheet-cta secondary" href="#outside">Jump to 45-min ring</a>
       </div>
       <div class="who-block">
         <div class="who-label">Who are you?</div>
@@ -33,6 +34,7 @@
         <button class="chip rooftop-chip" data-filter="rooftop">Rooftop</button>
         <button class="chip" data-filter="restaurant">Restaurants</button>
         <button class="chip" data-filter="art">Art / cultural</button>
+        <button class="chip outside-chip" data-filter="outside-nyc">Outside NYC</button>
         <button class="chip" data-filter="literary">Literary</button>
         <button class="chip" data-filter="bookstore">Bookstore</button>
         <button class="chip" data-filter="library">Library</button>
@@ -61,6 +63,9 @@
     <div class="section-label">Literary <span id="count-lit">…</span></div>
     <div class="grid" id="grid-literary"></div>
 
+    <div class="section-label" id="outside">Outside NYC / 45-min ring <span id="count-out">…</span></div>
+    <div class="grid" id="grid-outside"></div>
+
     <div class="dim-wrap">
       <details class="archive" id="refDetails">
         <summary>
@@ -73,7 +78,7 @@
 
     <div class="empty" id="empty" hidden>
       <h3 style="font-family:Cormorant Garamond,Georgia,serif;font-size:1.4rem;color:var(--ink);margin-bottom:6px">Nothing in this filter</h3>
-      <p>Try Active or Rooftop — the shortlist is curated on purpose.</p>
+      <p>Try Active, Rooftop, or Outside NYC — the shortlist is curated on purpose.</p>
     </div>
 
     <footer>
@@ -136,6 +141,7 @@
     function placeholderClass(item, i) {
       const tags = item.tags || [];
       if (tags.includes("rooftop")) return "ph-roof";
+      if (tags.includes("outside-nyc")) return "ph-art";
       if (tags.includes("art")) return "ph-art";
       if (tags.includes("literary") || tags.includes("bookstore") || tags.includes("library")) return "ph-lit";
       return ["", "ph-2", "ph-3"][i % 3];
@@ -167,6 +173,7 @@
       restaurant: document.getElementById("grid-restaurant"),
       art: document.getElementById("grid-art"),
       literary: document.getElementById("grid-literary"),
+      outside: document.getElementById("grid-outside"),
       other: document.getElementById("grid-other")
     };
 
@@ -235,6 +242,7 @@
       if (filter === "inquire") return badge === "inquire";
       if (filter === "reference") return badge === "reference";
       if (filter === "honorable") return badge === "honorable";
+      if (filter === "outside-nyc") return hasTag(item, "outside-nyc");
       return true;
     }
     function bucketFor(item) {
@@ -247,6 +255,7 @@
         // also put pure rooftop-section venues in rooftop grid.
       }
       if (item.section === "rooftop") return "rooftop";
+      if (item.section === "outside") return "outside";
       if (hasTag(item, "literary") && !isOther(item)) return "literary";
       if (item.section === "art") return "art";
       if (item.section === "restaurant") return "restaurant";
@@ -264,7 +273,7 @@
       const hood = esc(item.neighborhood || "Brooklyn");
       const url = safeUrl(item.listing_url);
       const bullets = (item.bullets || []).map((b) => "<li>" + esc(b) + "</li>").join("");
-      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant","literary","bookstore","library","micro","black-owned","queer-owned","queer-mission"].includes(t)).map((t) =>
+      const tagHtml = (item.tags || []).filter((t) => ["rooftop","terrace","outdoor","art","restaurant","literary","bookstore","library","micro","black-owned","queer-owned","queer-mission","outside-nyc"].includes(t)).map((t) =>
         '<span class="tag ' + esc(t) + '">' + esc(t.replace(/-/g, " ")) + "</span>"
       ).join("");
       const ownershipHtml = item.ownership ? '<div class="ownership">' + esc(item.ownership) + "</div>" : "";
@@ -292,12 +301,13 @@
             '<span class="photo-chip">' + hood + "</span>" +
           "</div>" +
           '<div class="card-body">' +
-            '<div class="meta">' + hood + (item.section === "rooftop" ? " · rooftop" : "") + (item.section === "literary" ? " · literary" : "") + (hasTag(item, "micro") ? " · micro" : "") + "</div>" +
+            '<div class="meta">' + hood + (item.travel ? " · " + esc(item.travel) : "") + (item.section === "rooftop" ? " · rooftop" : "") + (item.section === "outside" ? " · outside NYC" : "") + (item.section === "literary" ? " · literary" : "") + (hasTag(item, "micro") ? " · micro" : "") + "</div>" +
             '<h2 class="name">' + name + "</h2>" +
             ownershipHtml +
             (tagHtml ? '<div class="tags">' + tagHtml + "</div>" : "") +
             (bullets ? '<ul class="bullets">' + bullets + "</ul>" : "") +
             '<div class="facts">' +
+              (item.travel ? "<div class=\"fact-travel\">Travel from BK · <strong>" + esc(item.travel) + "</strong></div>" : "") +
               "<div>Capacity · <strong>" + esc(item.capacity || "TBA") + "</strong></div>" +
               "<div>Outdoor · <strong>" + esc(item.outdoor || "—") + "</strong></div>" +
               "<div>Pricing lean · <strong>" + esc(item.pricing_model || item.pricing || "—") + "</strong></div>" +
@@ -370,6 +380,16 @@
         document.getElementById("refDetails").open = true;
       } else if (filter === "rooftop") {
         fill(grids.rooftop, roofItems);
+      } else if (filter === "outside-nyc") {
+        fill(grids.outside, shown.filter((x) => !isOther(x)).map((item, i) => ({ item, i })));
+        const othOut = shown.filter((x) => isOther(x));
+        fill(grids.other, othOut.map((item, i) => ({ item, i })));
+        if (othOut.length) document.getElementById("refDetails").open = true;
+      } else if (filter === "art") {
+        fill(grids.art, shown.filter((x) => !isOther(x)).map((item, i) => ({ item, i })));
+        const othArt = shown.filter((x) => isOther(x));
+        fill(grids.other, othArt.map((item, i) => ({ item, i })));
+        if (othArt.length) document.getElementById("refDetails").open = true;
       } else if (["literary","bookstore","library","black-owned","queer-owned","queer-mission"].includes(filter)) {
         const litM = shown.filter((x) => !isOther(x));
         const othM = shown.filter((x) => isOther(x));
@@ -387,11 +407,13 @@
         const restShow = allListings.filter((x) => passesFilter(x) && x.section === "restaurant");
         const litShow = allListings.filter((x) => passesFilter(x) && hasTag(x, "literary") && !isOther(x));
         const artShow = allListings.filter((x) => passesFilter(x) && x.section === "art" && !hasTag(x, "literary"));
+        const outShow = allListings.filter((x) => passesFilter(x) && x.section === "outside");
         const otherShow = allListings.filter((x) => passesFilter(x) && isOther(x));
         fill(grids.rooftop, roofShow.map((item, i) => ({ item, i })));
         fill(grids.restaurant, restShow.map((item, i) => ({ item, i })));
         fill(grids.literary, litShow.map((item, i) => ({ item, i })));
         fill(grids.art, artShow.map((item, i) => ({ item, i })));
+        fill(grids.outside, outShow.map((item, i) => ({ item, i })));
         fill(grids.other, otherShow.map((item, i) => ({ item, i })));
       }
 
@@ -400,6 +422,8 @@
       document.getElementById("count-art").textContent = grids.art.children.length ? (grids.art.children.length + " venues") : "";
       const litCount = document.getElementById("count-lit");
       if (litCount) litCount.textContent = grids.literary.children.length ? (grids.literary.children.length + " venues") : "";
+      const outCount = document.getElementById("count-out");
+      if (outCount) outCount.textContent = grids.outside.children.length ? (grids.outside.children.length + " venues") : "";
 
       // Hide empty section labels
       const roofLabel = document.getElementById("rooftops");
@@ -410,7 +434,7 @@
         const grid = lab.nextElementSibling;
         if (!grid || !grid.classList.contains("grid")) return;
         if (lab.id === "rooftops") return;
-        const hide = filter === "rooftop" || filter === "reference" || filter === "honorable" || !grid.children.length;
+        const hide = filter === "rooftop" || filter === "outside-nyc" || filter === "reference" || filter === "honorable" || !grid.children.length;
         lab.style.display = hide ? "none" : "";
         grid.style.display = hide ? "none" : "";
       });
@@ -418,11 +442,18 @@
         roofLabel.style.display = grids.rooftop.children.length ? "" : "none";
         grids.rooftop.style.display = grids.rooftop.children.length ? "" : "none";
       }
+      if (filter === "outside-nyc") {
+        const outLabel = document.getElementById("outside");
+        if (outLabel) {
+          outLabel.style.display = grids.outside.children.length ? "" : "none";
+          grids.outside.style.display = grids.outside.children.length ? "" : "none";
+        }
+      }
       if (filter === "reference" || filter === "honorable") {
         document.querySelector(".dim-wrap").style.display = "";
       }
 
-      const any = grids.rooftop.children.length + grids.restaurant.children.length + grids.art.children.length + grids.literary.children.length + grids.other.children.length;
+      const any = grids.rooftop.children.length + grids.restaurant.children.length + grids.art.children.length + grids.literary.children.length + grids.outside.children.length + grids.other.children.length;
       empty.hidden = any > 0;
     }
 

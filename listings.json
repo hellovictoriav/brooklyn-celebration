@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-23",
+  "updated": "2026-08-25",
   "brief": "Fall 2026 · soft 60–90 guests (cost may flex count) · prefer package/buyout · ceremony↔party spectrum informed by space",
   "anchors": [
     "Mango Bay",
@@ -8,7 +8,7 @@
     "Resident chef concept"
   ],
   "scorecard_url": "https://docs.google.com/spreadsheets/d/17fXuYYrsyjKIUlYfVJmSmAf_ob1d3-dpAL6hBzge20Q/edit",
-  "market_note": "Active Brooklyn shortlist for Victoria & Jackie. Rooftops for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease; literary bookstores/libraries as a new lane (incl. Black/queer-owned priority inquire + micro honorable). Price bands are best-effort (estimate vs confirmed) — Scorecard Sheet is shared collab with Jackie.",
+  "market_note": "Active Brooklyn shortlist for Victoria & Jackie, plus an honest Outside NYC / ~45-min ring (Jersey City, Newark, South Orange, Montclair, Nyack, Yonkers). Rooftops for fall evenings; art spaces for ceremony-forward energy; restaurant buyouts for package ease; literary bookstores/libraries as a lane (incl. Black/queer-owned priority inquire + micro honorable). Travel times are from Brooklyn, door-to-door ranges — not marketing mins. Price bands are best-effort (estimate vs confirmed) — Scorecard Sheet is shared collab with Jackie.",
   "listings": [
     {
       "id": "celestine",
@@ -806,6 +806,318 @@
       "price_notes": "ESTIMATE: Works Catering mins often cited Mon–Thu ~$10k; Fri/Sun eve ~$12.5k; Sat ~$17.5k; F&B ~$180–300/pp. Knot avg ~$12.4k. Queer-mission NOT queer-owned."
     },
     {
+      "id": "art-house-productions",
+      "section": "outside",
+      "name": "Art House Productions",
+      "neighborhood": "Jersey City NJ",
+      "travel": "~30–45 min PATH from BK (WTC → Grove / Exchange; deeper BK can stretch)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "active"
+      ],
+      "capacity": "Theater cleared ~200 / 99 seated; lobby + gallery up to ~125",
+      "outdoor": "Indoor gallery + flexible theater (urban street-level)",
+      "pricing": "Cited: events from $2.5k · film $3k · weddings & parties from $5k",
+      "ceremony_party": "Gallery cocktail → theater reception / dance",
+      "bullets": [
+        "Jersey City performing + visual arts center — gallery and flexible black-box theater",
+        "Weddings and parties start at $5k (events from $2.5k) — custom quote after site visit",
+        "Theater 99 seats (or ~110 alt) / cleared for ~200; lobby + gallery ~125",
+        "Honest PATH from Brooklyn ~30–45 (not a 15-min hop from Bed-Stuy)",
+        "Required site visit before booking — Jotform inquiry"
+      ],
+      "listing_url": "https://www.arthouseproductions.org/products/event-rentals",
+      "photo_url": "",
+      "photos": [
+        "images/art-house-productions/01.png",
+        "images/art-house-productions/02.png",
+        "images/art-house-productions/03.png"
+      ],
+      "notes": "Active outside-NYC keeper. Gallery + theater.",
+      "photo_local": "art-house-productions/01.png",
+      "price_range": "Cited weddings/parties from $5k (events from $2.5k)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.arthouseproductions.org/products/event-rentals · Jotform visit/quote https://form.jotform.com/243435373629159 · site visit required.",
+      "fall_2026_note": "Inquire Fall ’26 now; PATH-easy JC but not in Brooklyn.",
+      "price_notes": "CITED official: Events from $2,500; film $3,000; weddings & parties from $5,000. Final price is a custom quote. Theater 99 / cleared ~200; lobby+gallery ~125."
+    },
+    {
+      "id": "montclair-art-museum",
+      "section": "outside",
+      "name": "Montclair Art Museum",
+      "neighborhood": "Montclair NJ",
+      "travel": "~35–50 min car from BK (transit is longer — plan a car/van)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Leir Hall seated ~200 / cocktail ~250; lawn add-on with indoor rental",
+      "outdoor": "South Mountain Front Lawn (ceremony/cocktail with Leir Hall or Lehman Court)",
+      "pricing": "HCTG: off-peak from $8k / peak (Sep–Dec incl.) from $12k",
+      "ceremony_party": "Lawn ceremony → Leir Hall dinner/dance",
+      "bullets": [
+        "Museum wedding: lawn + Leir Hall (skylights, brick, 45' ceilings) or Lehman Court lobby",
+        "Lawn is sculpture-dotted and seasonal — only with an indoor rental",
+        "Car ~35–50 from Brooklyn; do not sell as PATH-easy",
+        "Contact Meryl Hillsberg — mhillsberg@montclairartmuseum.org",
+        "Peak (Mar–Jun, Sep–Dec) pricing starts higher — Fall ’26 is peak"
+      ],
+      "listing_url": "https://www.montclairartmuseum.org/rentals",
+      "photo_url": "",
+      "photos": [
+        "images/montclair-art-museum/01.jpg",
+        "images/montclair-art-museum/02.jpg",
+        "images/montclair-art-museum/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. Lawn + Leir Hall.",
+      "photo_local": "montclair-art-museum/01.jpg",
+      "price_range": "Cited peak from ~$12k / off-peak from ~$8k (site)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.montclairartmuseum.org/rentals · mhillsberg@montclairartmuseum.org · 3 South Mountain Ave.",
+      "fall_2026_note": "Fall is peak pricing; lawn weather-dependent — hold indoor first.",
+      "price_notes": "CITED Here Comes The Guide: off-peak (Jan/Feb/Jul/Aug) from $8k; peak (Mar–Jun, Sep–Dec) from $12k. Add-ons: piano, AV, lighting, tables/chairs. Confirm 2026."
+    },
+    {
+      "id": "hopper-90-north",
+      "section": "outside",
+      "name": "Edward Hopper House + 90 North",
+      "neighborhood": "Nyack NY",
+      "travel": "~45–70 min stretch car from BK (not a transit-first plan)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Garden combo ~60–90 sweet; 90 North studio+courtyard 30–40 seated / 70–80 cocktail; garden add up to ~150",
+      "outdoor": "Hopper garden (lawn + brick patio + stage) adjoining 90 North courtyard",
+      "pricing": "Cited 90 North: studio+courtyard from $2.5k/4h; +gallery $1.5k; +Hopper garden $2.5k",
+      "ceremony_party": "Garden ceremony → courtyard / studio dinner",
+      "bullets": [
+        "Combo: Hopper House garden + 90 North contemporary gallery courtyard in Nyack",
+        "Right-sized for 60–90 if you take the garden add-on (studio alone is tight seated)",
+        "Garden season May–Oct — target Sept–mid Oct before it cools",
+        "Stretch car ~45–70 from Brooklyn; skip the Metro-North + taxi fantasy for 75 guests",
+        "info@hopperhouse.org · 90 North private-events page"
+      ],
+      "listing_url": "https://www.90northbroadway.com/private-events",
+      "photo_url": "",
+      "photos": [
+        "images/hopper-90-north/01.jpg",
+        "images/hopper-90-north/02.jpg",
+        "images/hopper-90-north/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. Garden combo Sept–mid Oct.",
+      "photo_local": "hopper-90-north/01.jpg",
+      "price_range": "Cited combo venue from ~$5–6.5k / 4h before F&B",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.90northbroadway.com/private-events · info@hopperhouse.org · Hopper rental https://www.edwardhopperhouse.org/rental.html",
+      "fall_2026_note": "Garden window Sept–mid Oct; weekday/off-season discounts exist — ask.",
+      "price_notes": "CITED 90 North: Studio & Courtyard from $2,500/4 hrs; +Gallery $1,500; +Hopper Museum Garden $2,500 (addl hrs pro-rated). Weekday/off-season discounts. F&B / tenting extra."
+    },
+    {
+      "id": "newark-museum",
+      "section": "outside",
+      "name": "The Newark Museum of Art",
+      "neighborhood": "Newark NJ",
+      "travel": "~40–55 min PATH from BK (to Newark Penn + walk/short ride)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Engelhard Court seated ~220 / reception 250–300; garden + Welcome Center scale down for 60–90",
+      "outdoor": "Alice Ransom Dreyfuss Memorial Garden (sculpture courtyard)",
+      "pricing": "Cited pkgs: reception $10k / ceremony+reception $12k (5.5h + prep)",
+      "ceremony_party": "Garden or Court ceremony → Court dinner/dance",
+      "bullets": [
+        "Museum campus: Engelhard Court, Ballantine House, Dreyfuss Garden, Welcome Center",
+        "Published-style pkgs commonly $10k reception / $12k ceremony+reception + one gallery at cocktail",
+        "PATH ~40–55 from Brooklyn — honest, not 'just across the river'",
+        "Approved caterer list; 50% deposit to hold a date",
+        "specialevents@newarkmuseumart.org"
+      ],
+      "listing_url": "https://newarkmuseumart.org/host-event/",
+      "photo_url": "",
+      "photos": [
+        "images/newark-museum/01.jpg",
+        "images/newark-museum/02.jpg",
+        "images/newark-museum/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. Pkgs $10k/$12k.",
+      "photo_local": "newark-museum/01.jpg",
+      "price_range": "Cited pkgs $10k reception / $12k ceremony+reception",
+      "pricing_model": "package",
+      "reserve_how": "https://newarkmuseumart.org/host-event/ · specialevents@newarkmuseumart.org · 50% deposit to hold.",
+      "fall_2026_note": "Fall Saturdays — inquire now; garden as ceremony layer.",
+      "price_notes": "CITED HCTG/Zola-style pkgs: reception only $10k; ceremony+reception $12k; ceremony-only $2k/2h. Often includes 5.5h event + prep, one gallery at cocktail, tables/chairs, day-of coordinator. Confirm 2026."
+    },
+    {
+      "id": "sopac-loft",
+      "section": "outside",
+      "name": "SOPAC — The Loft",
+      "neighborhood": "South Orange NJ",
+      "travel": "Next to NJ Transit; ~45–60 min from BK via NYP or Newark (not a 20-min hop)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "active"
+      ],
+      "capacity": "Loft ~100 seated / ~225 reception; 2,185 sq ft + kitchen",
+      "outdoor": "Indoor loft — two walls of windows over South Mountain Reservation",
+      "pricing": "Inquire — no public wedding rate",
+      "ceremony_party": "Loft ceremony + reception under one roof",
+      "bullets": [
+        "Performing-arts loft next to the South Orange NJ Transit station",
+        "100 seated / 225 standing; sprung floor, projector, adjacent catering kitchen",
+        "Outside caterers allowed — operational win",
+        "Train-adjacent but door-to-door from Brooklyn is still ~45–60",
+        "rentals@sopacnow.org after the inquiry form; tours by appointment"
+      ],
+      "listing_url": "https://www.sopacnow.org/rentals/",
+      "photo_url": "",
+      "photos": [
+        "images/sopac-loft/01.jpg",
+        "images/sopac-loft/02.jpg",
+        "images/sopac-loft/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. 100 seated loft.",
+      "photo_local": "sopac-loft/01.jpg",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.sopacnow.org/rentals/ · inquiry form then rentals@sopacnow.org to tour · 1 SOPAC Way.",
+      "fall_2026_note": "Fall weekends — submit form early; Loft is the 75-scale room (not the 439-seat hall).",
+      "price_notes": "UNPUBLISHED — quote after inquiry. Loft 2,185 sq ft; 100 seated / 225 reception; outside caterers OK. Performance Hall is oversized for 60–90."
+    },
+    {
+      "id": "mana-contemporary",
+      "section": "outside",
+      "name": "Mana Contemporary",
+      "neighborhood": "Jersey City NJ",
+      "travel": "~30–45 min PATH to Journal Square + ~10-min walk (or campus lot)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Annex seated ~120 / standing ~200; Biergarten seated ~172 / standing ~250 — right-size a corner for 60–90",
+      "outdoor": "Biergarten + industrial campus courtyards",
+      "pricing": "Inquire via Great Performances (unpublished site fee)",
+      "ceremony_party": "Gallery/Annex ceremony → Biergarten party",
+      "bullets": [
+        "1920s warehouse arts campus — Annex, Biergarten, Theatre, Labs",
+        "Book/cater through Great Performances — celebratefood@greatperformances.com",
+        "PATH Journal Square is the honest transit story (then a walk)",
+        "Industrial white-wall energy; ask for a 75-scale footprint, not the full warehouse",
+        "Free campus lot if guests drive"
+      ],
+      "listing_url": "https://greatperformances.com/venues/mana-contemporary/",
+      "photo_url": "",
+      "photos": [
+        "images/mana-contemporary/01.webp",
+        "images/mana-contemporary/02.webp",
+        "images/mana-contemporary/03.webp"
+      ],
+      "notes": "Active outside-NYC keeper. Annex / Biergarten via GP.",
+      "photo_local": "mana-contemporary/01.webp",
+      "price_range": "Inquire (GP catering + site)",
+      "pricing_model": "package / F&B min",
+      "reserve_how": "https://greatperformances.com/venues/mana-contemporary/ · celebratefood@greatperformances.com · 212-727-2424.",
+      "fall_2026_note": "Ask Annex vs Biergarten for Fall 75 + rain plan.",
+      "price_notes": "UNPUBLISHED — Great Performances exclusive catering partner. Quote by space/headcount. Biergarten 172/250; Glass Gallery Annex 120/200. Ask smaller footprint for 60–90."
+    },
+    {
+      "id": "hudson-river-museum",
+      "section": "outside",
+      "name": "Hudson River Museum",
+      "neighborhood": "Yonkers NY",
+      "travel": "Often just over 45 from BK (car ~45–65; Metro-North + taxi adds friction)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "active"
+      ],
+      "capacity": "Lobby seated ~65 / cocktail ~120; courtyard with lobby; Hudson Room is larger than we need",
+      "outdoor": "Private courtyard (only with lobby) + Hudson Room River Terrace",
+      "pricing": "Inquire — fees by space, headcount, security/maintenance",
+      "ceremony_party": "Courtyard ceremony → lobby reception (skip the ballroom unless count jumps)",
+      "bullets": [
+        "Yonkers museum: courtyard + lobby is the 60–90 story; Hudson Room is ballroom-scale",
+        "Courtyard only rents with the lobby — rain plan is built in",
+        "Honest travel: often just over 45 minutes from Brooklyn",
+        "Glenview mansion tours can add-on — pretty, not the party",
+        "Inquiry form on HRM weddings page"
+      ],
+      "listing_url": "https://www.hrm.org/museum-rentals/weddings-events/",
+      "photo_url": "",
+      "photos": [
+        "images/hudson-river-museum/01.jpg",
+        "images/hudson-river-museum/02.jpg",
+        "images/hudson-river-museum/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. Courtyard + lobby. Often just over 45.",
+      "photo_local": "hudson-river-museum/01.jpg",
+      "price_range": "Inquire (space + security/maintenance)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://www.hrm.org/museum-rentals/weddings-events/ · inquiry form on page · 511 Warburton Ave, Yonkers · (914) 963-4550.",
+      "fall_2026_note": "Courtyard + lobby for Fall; confirm just-over-45 travel with a weekend timing test.",
+      "price_notes": "UNPUBLISHED — rental depends on spaces, guest count, time, plus maintenance/security. Ask lobby+courtyard quote for ~75, not Hudson Room (230 banquet)."
+    },
+    {
+      "id": "akwaaba",
+      "section": "outside",
+      "name": "Akwaaba Gallery",
+      "neighborhood": "Newark NJ",
+      "travel": "~40–55+ min PATH + local from BK (West Ward — not the downtown museum cluster)",
+      "badge": "active",
+      "tags": [
+        "outside-nyc",
+        "art",
+        "outdoor",
+        "black-owned",
+        "active"
+      ],
+      "capacity": "Tight seated ~49; cocktail + 900 sq ft patio may stretch toward a soft 60",
+      "outdoor": "Patio in warmer months (furniture included; confirm rain)",
+      "pricing": "Inquire — no public wedding rate",
+      "ceremony_party": "Intimate gallery ceremony + patio cocktail — capacity due diligence",
+      "bullets": [
+        "Black-owned Newark gallery — Laura + Ray Palmer (verified)",
+        "Seated ~49 is honest; cocktail + patio might flex, not a clean 75 seated",
+        "Open white-wall gallery + fireplaces; patio in season",
+        "917-260-9122 · 509 South Orange Ave",
+        "Do not tag queer-owned — ownership is Black-owned, not verified queer-owned"
+      ],
+      "listing_url": "https://akwaabagallery.com/",
+      "photo_url": "",
+      "photos": [
+        "images/akwaaba/01.jpg",
+        "images/akwaaba/02.jpg",
+        "images/akwaaba/03.jpg"
+      ],
+      "notes": "Active outside-NYC keeper. Black-owned verified. Tight seated.",
+      "photo_local": "akwaaba/01.jpg",
+      "ownership": "Black-owned (Laura + Ray Palmer)",
+      "price_range": "Inquire (unpublished)",
+      "pricing_model": "venue fee",
+      "reserve_how": "https://akwaabagallery.com/ · 917-260-9122 · 509 South Orange Ave, Newark.",
+      "fall_2026_note": "Tour for seated-49 vs cocktail+patio; patio is Fall-sensitive.",
+      "price_notes": "UNPUBLISHED. Seated capacity commonly ~49; patio ~900 sq ft warmer months. Confirm whether cocktail 60–75 is realistic. Black-owned verified — not tagged queer-owned."
+    },
+    {
       "id": "bar-kabawa",
       "section": "reference",
       "name": "Bar Kabawa",
@@ -1070,6 +1382,49 @@
       "reserve_how": "https://www.cafeconlibrosbk.com/event-partnership-agreement · events@cafeconlibrosbk.com · Kalima DeSuze.",
       "fall_2026_note": "MICRO / tiny — welcome drinks only.",
       "price_notes": "CITED: $200 or $10/person for max 20 / 2 hours. Tiny — welcome drinks only."
+    },
+    {
+      "id": "abake",
+      "section": "honorable",
+      "name": "Àbákẹ́ Books & Cafe",
+      "neighborhood": "Jersey City NJ",
+      "travel": "~30–45 min PATH from BK (Heights — similar PATH story to downtown JC, then local)",
+      "badge": "honorable",
+      "tags": [
+        "outside-nyc",
+        "literary",
+        "bookstore",
+        "micro",
+        "honorable",
+        "black-owned",
+        "queer-owned"
+      ],
+      "capacity": "Too small for 75 — micro / welcome-drinks only",
+      "outdoor": "Street-level cafe (no event yard)",
+      "pricing": "Inquire private events / workshops — unpublished",
+      "ceremony_party": "Satellite reading / welcome coffee — not the reception",
+      "bullets": [
+        "Black queer woman–owned verified — Jacques Peace Thomas (site + NJ Monthly)",
+        "Literary fourth space at 2 Webster Ave, JC Heights — URL confirmed abakebooks.com",
+        "Too small for 75: keep as micro honorable, not a main-room candidate",
+        "Hosts workshops, birthday dinners, private events at cafe scale",
+        "PATH-easy JC, wrong capacity — satellite only"
+      ],
+      "listing_url": "https://abakebooks.com",
+      "photo_url": "",
+      "photos": [
+        "images/abake/01.jpg",
+        "images/abake/02.jpg",
+        "images/abake/03.jpg"
+      ],
+      "notes": "Honorable micro. URL verified. Black queer woman–owned verified.",
+      "photo_local": "abake/01.jpg",
+      "ownership": "Black queer woman–owned (Jacques Peace Thomas)",
+      "price_range": "Inquire (micro / satellite)",
+      "pricing_model": "unknown",
+      "reserve_how": "https://abakebooks.com · https://abakebooks.com/pages/the-space · IG @abake.cafe · 2 Webster Ave, Jersey City.",
+      "fall_2026_note": "MICRO — welcome coffee / reading night only.",
+      "price_notes": "UNPUBLISHED — cafe/workshop scale. Too small for 75. Black queer woman–owned verified on site ('A Black Queer woman-owned holistic brand')."
     }
   ]
 }
